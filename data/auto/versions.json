@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "id": "version-menghuan-xiaochuzhan-cn-1.5.83-2026-12-07",
+      "gameId": "menghuan-xiaochuzhan",
+      "store": "cn",
+      "version": "1.5.83",
+      "releasedAt": "2026-12-07",
+      "notes": "1、新增主线剧情\n2、优化提升运行稳定性与加载速度\n3、修复若干已知问题",
+      "notesUrl": "https://apps.apple.com/cn/app/%E6%A2%A6%E5%B9%BB%E6%B6%88%E9%99%A4%E6%88%98/id6748513887?uo=4",
+      "ratingCount": 5578,
+      "averageRating": 4.60972,
+      "highlights": [],
+      "fetchedAt": "2026-12-07T11:56:58+08:00"
+    },
+    {
+      "id": "version-travel-town-us-2.12.1860-2026-12-06",
+      "gameId": "travel-town",
+      "store": "us",
+      "version": "2.12.1860",
+      "releasedAt": "2026-12-06",
+      "notes": "Welcome to the latest update of Travel Town!\nWe’ve been busy improving the game and addressing bugs for you. \nEnjoy!",
+      "notesUrl": "https://apps.apple.com/us/app/travel-town-merge-adventure/id1521236603?uo=4",
+      "ratingCount": 196572,
+      "averageRating": 4.81331,
+      "highlights": [],
+      "fetchedAt": "2026-12-07T11:56:58+08:00"
+    },
+    {
       "id": "version-merge-cooking-us-1.68.0-2026-12-02",
       "gameId": "merge-cooking",
       "store": "us",
@@ -625,5 +651,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-06T11:39:14+08:00"
+  "updatedAt": "2026-12-07T11:56:58+08:00"
 }
