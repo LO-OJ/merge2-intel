@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "id": "version-tasty-travels-us-70.0-2026-12-07",
+      "gameId": "tasty-travels",
+      "store": "us",
+      "version": "70.0",
+      "releasedAt": "2026-12-07",
+      "notes": "Minor bug fixes and improvements.",
+      "notesUrl": "https://apps.apple.com/us/app/tasty-travels-merge-game/id6471045672?uo=4",
+      "ratingCount": 66560,
+      "averageRating": 4.6188,
+      "highlights": [],
+      "fetchedAt": "2026-12-08T15:59:04+08:00"
+    },
+    {
+      "id": "version-merge-hotel-us-1.1.47-2026-12-07",
+      "gameId": "merge-hotel",
+      "store": "us",
+      "version": "1.1.47",
+      "releasedAt": "2026-12-07",
+      "notes": "Fixes of critical errors, minor bugfixes, improved overall stability",
+      "notesUrl": "https://apps.apple.com/us/app/merge-hotel-empire-design-game/id1577970257?uo=4",
+      "ratingCount": 104651,
+      "averageRating": 4.62859,
+      "highlights": [],
+      "fetchedAt": "2026-12-08T15:59:04+08:00"
+    },
+    {
       "id": "version-menghuan-xiaochuzhan-cn-1.5.83-2026-12-07",
       "gameId": "menghuan-xiaochuzhan",
       "store": "cn",
@@ -651,5 +677,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-07T11:56:58+08:00"
+  "updatedAt": "2026-12-08T15:59:04+08:00"
 }
