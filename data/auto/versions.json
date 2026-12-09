@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "id": "version-merge-county-us-v5.16.0-2026-12-08",
+      "gameId": "merge-county",
+      "store": "us",
+      "version": "v5.16.0",
+      "releasedAt": "2026-12-08",
+      "notes": "Welcome to Newburyton, where there’s something fun happening every day!\nThere are new events coming, full of unique stories and friendly new characters for you to meet!\nUpdate your game now to enjoy all the fun to be had in Merge County!\nYou don’t want to miss it!",
+      "notesUrl": "https://apps.apple.com/us/app/merge-county/id1586279379?uo=4",
+      "ratingCount": 24432,
+      "averageRating": 4.76334,
+      "highlights": [],
+      "fetchedAt": "2026-12-09T15:25:32+08:00"
+    },
+    {
+      "id": "version-gossip-harbor-us-4.14.0-2026-12-08",
+      "gameId": "gossip-harbor",
+      "store": "us",
+      "version": "4.14.0",
+      "releasedAt": "2026-12-08",
+      "notes": "NEW EPISODE EVERY FRIDAY!\n- NEW EPISODE: With new chapter updates every Friday; follow Quinn as she exposes secrets and solves puzzles.\n- NEW EVENT:Quinn and Olivia went to Gingerbread Village for some holiday fun, but they were turned into gingerbread people! Now it’s up to Coconut to save them! Explore the wintry map to help Coconut rescue his favorite humans before Christmas.",
+      "notesUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294?uo=4",
+      "ratingCount": 219072,
+      "averageRating": 4.61917,
+      "highlights": [],
+      "fetchedAt": "2026-12-09T15:25:32+08:00"
+    },
+    {
       "id": "version-tasty-travels-us-70.0-2026-12-07",
       "gameId": "tasty-travels",
       "store": "us",
@@ -677,5 +703,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T15:59:04+08:00"
+  "updatedAt": "2026-12-09T15:25:32+08:00"
 }
