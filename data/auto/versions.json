@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "id": "version-merge-gardens-us-1.59.0-2026-12-10",
+      "gameId": "merge-gardens",
+      "store": "us",
+      "version": "1.59.0",
+      "releasedAt": "2026-12-10",
+      "notes": "Here comes a festive Merge Gardens update!\n\nEvents!\n- Winter Toys\n- Snowy Collection\n- Festive Preparations\n- Seasonal Gift Bags\n- The Evergrowth Frostfall\n- Hillside Holidays\n- One Day at Sea\n\n- 50 new puzzles!\n- New Garden Customization!\n- Bug fixes and improvements.",
+      "notesUrl": "https://apps.apple.com/us/app/merge-gardens/id1464675244?uo=4",
+      "ratingCount": 43290,
+      "averageRating": 4.62954,
+      "highlights": [],
+      "fetchedAt": "2026-12-11T19:53:15+08:00"
+    },
+    {
       "id": "version-seaside-escape-us-2.11.0-2026-12-09",
       "gameId": "seaside-escape",
       "store": "us",
@@ -742,5 +755,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T18:59:21+08:00"
+  "updatedAt": "2026-12-11T19:53:15+08:00"
 }
