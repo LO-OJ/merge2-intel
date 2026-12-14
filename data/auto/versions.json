@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "id": "version-travel-town-us-2.12.1871-2026-12-13",
+      "gameId": "travel-town",
+      "store": "us",
+      "version": "2.12.1871",
+      "releasedAt": "2026-12-13",
+      "notes": "Welcome to the latest update of Travel Town!\nWe’ve been busy improving the game and addressing bugs for you. \nEnjoy!",
+      "notesUrl": "https://apps.apple.com/us/app/travel-town-merge-adventure/id1521236603?uo=4",
+      "ratingCount": 197604,
+      "averageRating": 4.81365,
+      "highlights": [],
+      "fetchedAt": "2026-12-14T18:24:09+08:00"
+    },
+    {
+      "id": "version-merge-hotel-us-1.1.48-2026-12-13",
+      "gameId": "merge-hotel",
+      "store": "us",
+      "version": "1.1.48",
+      "releasedAt": "2026-12-13",
+      "notes": "Fixes of critical errors, minor bugfixes, improved overall stability",
+      "notesUrl": "https://apps.apple.com/us/app/merge-hotel-empire-design-game/id1577970257?uo=4",
+      "ratingCount": 104695,
+      "averageRating": 4.62857,
+      "highlights": [],
+      "fetchedAt": "2026-12-14T18:24:09+08:00"
+    },
+    {
       "id": "version-merge-gardens-us-1.59.0-2026-12-10",
       "gameId": "merge-gardens",
       "store": "us",
@@ -755,5 +781,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-13T17:52:23+08:00"
+  "updatedAt": "2026-12-14T18:24:09+08:00"
 }

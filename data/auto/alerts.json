@@ -1,6 +1,21 @@
 {
   "alerts": [
     {
+      "id": "alert-20261214-us-app-travel-town-2.12.1871-version",
+      "date": "2026-12-14",
+      "type": "version",
+      "country": "us",
+      "gameId": "travel-town",
+      "appId": "1521236603",
+      "name": "Travel Town",
+      "version": "2.12.1871",
+      "rank": null,
+      "prevRank": null,
+      "confidence": "medium",
+      "summary": "Travel Town 发布新版本 2.12.1871（美区），更新说明命中：update。",
+      "sourceUrl": "https://apps.apple.com/us/app/id1521236603"
+    },
+    {
       "id": "alert-20261212-us-puzzle-grossing-merge-mansion-rank-jump",
       "date": "2026-12-12",
       "type": "rank-jump",
@@ -548,5 +563,5 @@
       "sourceUrl": "https://apps.apple.com/us/app/id6618142292"
     }
   ],
-  "updatedAt": "2026-12-13T17:52:23+08:00"
+  "updatedAt": "2026-12-14T18:24:09+08:00"
 }
