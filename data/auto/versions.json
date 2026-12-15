@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "id": "version-merge-mansion-us-26.10.01-2026-12-15",
+      "gameId": "merge-mansion",
+      "store": "us",
+      "version": "26.10.01",
+      "releasedAt": "2026-12-15",
+      "notes": "'Tis the season in Hopewell Bay, and there's plenty to unwrap in this update!\n\n- Step inside The Atelier, the newest area, and lend Maddie a hand as you explore.\n- Get into the holiday spirit with festive winter events!\n- We're removing Area Keys to make it easier to unlock new areas.\n- Enjoy smoother gameplay with a fresh round of improvements and bug fixes.",
+      "notesUrl": "https://apps.apple.com/us/app/merge-mansion-mystery-story/id1484442152?uo=4",
+      "ratingCount": 204775,
+      "averageRating": 4.56454,
+      "highlights": [],
+      "fetchedAt": "2026-12-16T00:21:49+08:00"
+    },
+    {
+      "id": "version-merge-hotel-us-1.1.49-2026-12-15",
+      "gameId": "merge-hotel",
+      "store": "us",
+      "version": "1.1.49",
+      "releasedAt": "2026-12-15",
+      "notes": "Fixes of critical errors, minor bugfixes, improved overall stability",
+      "notesUrl": "https://apps.apple.com/us/app/merge-hotel-empire-design-game/id1577970257?uo=4",
+      "ratingCount": 104696,
+      "averageRating": 4.62856,
+      "highlights": [],
+      "fetchedAt": "2026-12-16T00:21:49+08:00"
+    },
+    {
       "id": "version-travel-town-us-2.12.1871-2026-12-13",
       "gameId": "travel-town",
       "store": "us",
@@ -781,5 +807,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-14T18:24:09+08:00"
+  "updatedAt": "2026-12-16T00:21:49+08:00"
 }

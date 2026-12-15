@@ -1,6 +1,18 @@
 {
   "drafts": [
     {
+      "id": "draft-20261216-gamesindustry-a8d0a69748",
+      "title": "Coin Master developer Moon Active reportedly cutting 200 jobs despite record revenue year",
+      "excerpt": "Coin Master developer Moon Active is reportedly laying off around 200 employees, roughly 10% of its workforce. Read more",
+      "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+      "sourceId": "gamesindustry",
+      "publishedAt": "2026-12-14",
+      "lang": "en",
+      "fetchedAt": "2026-12-16T00:21:49+08:00",
+      "aiStatus": "none",
+      "relevance": null
+    },
+    {
       "id": "draft-20261211-gamesindustry-47722be764",
       "title": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
       "excerpt": "Saudi Arabia's Public Investment Fund (PIF) is reportedly nearing a deal to merge Electronic Arts and Savvy Games Group. Read more",
@@ -73,5 +85,5 @@
       "relevance": null
     }
   ],
-  "updatedAt": "2026-12-14T18:24:09+08:00"
+  "updatedAt": "2026-12-16T00:21:49+08:00"
 }

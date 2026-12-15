@@ -1,6 +1,21 @@
 {
   "alerts": [
     {
+      "id": "alert-20261216-us-app-merge-mansion-26.10.01-version",
+      "date": "2026-12-16",
+      "type": "version",
+      "country": "us",
+      "gameId": "merge-mansion",
+      "appId": "1484442152",
+      "name": "Merge Mansion",
+      "version": "26.10.01",
+      "rank": null,
+      "prevRank": null,
+      "confidence": "medium",
+      "summary": "Merge Mansion 发布新版本 26.10.01（美区），更新说明命中：event、season、update。",
+      "sourceUrl": "https://apps.apple.com/us/app/id1484442152"
+    },
+    {
       "id": "alert-20261214-us-app-travel-town-2.12.1871-version",
       "date": "2026-12-14",
       "type": "version",
@@ -563,5 +578,5 @@
       "sourceUrl": "https://apps.apple.com/us/app/id6618142292"
     }
   ],
-  "updatedAt": "2026-12-14T18:24:09+08:00"
+  "updatedAt": "2026-12-16T00:21:49+08:00"
 }
