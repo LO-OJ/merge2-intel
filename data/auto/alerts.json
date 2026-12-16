@@ -16,6 +16,21 @@
       "sourceUrl": "https://apps.apple.com/us/app/id1484442152"
     },
     {
+      "id": "alert-20261216-us-app-flambe-1.57.1-version",
+      "date": "2026-12-16",
+      "type": "version",
+      "country": "us",
+      "gameId": "flambe",
+      "appId": "6618142292",
+      "name": "Flambé",
+      "version": "1.57.1",
+      "rank": null,
+      "prevRank": null,
+      "confidence": "medium",
+      "summary": "Flambé 发布新版本 1.57.1（美区），更新说明命中：update。",
+      "sourceUrl": "https://apps.apple.com/us/app/id6618142292"
+    },
+    {
       "id": "alert-20261214-us-app-travel-town-2.12.1871-version",
       "date": "2026-12-14",
       "type": "version",
@@ -578,5 +593,5 @@
       "sourceUrl": "https://apps.apple.com/us/app/id6618142292"
     }
   ],
-  "updatedAt": "2026-12-16T00:21:49+08:00"
+  "updatedAt": "2026-12-16T18:01:57+08:00"
 }

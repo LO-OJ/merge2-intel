@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "id": "version-merge-cooking-us-1.70.0-2026-12-16",
+      "gameId": "merge-cooking",
+      "store": "us",
+      "version": "1.70.0",
+      "releasedAt": "2026-12-16",
+      "notes": "Welcome back, Chef!\nA new version of Merge Cooking is available!\nTo provide a better experience, we're working hard to optimize the game performance as well as bring you exciting content.\nWe hope you can enjoy the time playing!\nNew to the game? Don't worry. We've prepared step-by-step instructions to guide you through. Join us and have some fun.",
+      "notesUrl": "https://apps.apple.com/us/app/merge-cooking/id1643509748?uo=4",
+      "ratingCount": 53670,
+      "averageRating": 4.74898,
+      "highlights": [],
+      "fetchedAt": "2026-12-16T18:01:57+08:00"
+    },
+    {
       "id": "version-merge-mansion-us-26.10.01-2026-12-15",
       "gameId": "merge-mansion",
       "store": "us",
@@ -25,6 +38,19 @@
       "averageRating": 4.62856,
       "highlights": [],
       "fetchedAt": "2026-12-16T00:21:49+08:00"
+    },
+    {
+      "id": "version-flambe-us-1.57.1-2026-12-15",
+      "gameId": "flambe",
+      "store": "us",
+      "version": "1.57.1",
+      "releasedAt": "2026-12-15",
+      "notes": "NEW CONTENT\nGet ready to spice up your kitchens because our latest update is here, and it's hotter than ever!\nNEW DISHES & INGREDIENTS: Dive into an array of fresh ingredients and delectable dishes!\nNEW LOCATION: We've added a new location for you to explore and renovate!\nBUG FIXES: We’ve been busy behind the scenes squashing pesky bugs!",
+      "notesUrl": "https://apps.apple.com/us/app/flamb%C3%A9-merge-and-cook/id6618142292?uo=4",
+      "ratingCount": 16821,
+      "averageRating": 4.8116,
+      "highlights": [],
+      "fetchedAt": "2026-12-16T18:01:57+08:00"
     },
     {
       "id": "version-travel-town-us-2.12.1871-2026-12-13",
@@ -807,5 +833,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T00:21:49+08:00"
+  "updatedAt": "2026-12-16T18:01:57+08:00"
 }
