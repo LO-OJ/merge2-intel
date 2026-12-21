@@ -1,6 +1,30 @@
 {
   "drafts": [
     {
+      "id": "draft-20261221-baijing-891b23135f",
+      "title": "泰国手游买量CPA从35泰铢涨到68泰铢，是素材问题还是竞价环境变了？",
+      "excerpt": "一款休闲合成类手游，去年底在泰国上线，团队8人，月买量预算约30万美元，主投Meta和Google UAC。今年4月起泰国CPA从35泰铢涨到68泰铢，D1留存维持在32%左右没掉，但回本周期从45天拉长到80天。已试过重做3套本地化素材、把出价策略从最低成本改成目标CPA、也开了TikTok渠道，CPA只降到58泰铢。现在卡在判断这波涨价是泰国休闲赛道竞价整体抬升，还是我们素材疲劳导致的，该继续加预算还是先收缩观察？",
+      "url": "https://www.baijing.cn/question/639559",
+      "sourceId": "baijing",
+      "publishedAt": "2026-12-20",
+      "lang": "zh",
+      "fetchedAt": "2026-12-21T09:46:01+08:00",
+      "aiStatus": "none",
+      "relevance": null
+    },
+    {
+      "id": "draft-20261221-baijing-816d44ae69",
+      "title": "泰国手游买量CPI涨了40%，5人小团队该砍渠道还是加预算？",
+      "excerpt": "我们一款休闲合成手游在泰国上线三个月，团队5人，买量+运营只有2个人，月投放预算约8万美元。最近两周在Meta和Google UAC的CPI从0.42美元涨到0.59美元，涨幅约40%，D1留存却从38%掉到31%。已试过把素材从静态图换成短视频、把出价从oCPM切到AEO，效果都不稳定，卡在素材更新节奏跟不上，一周最多产出12条，测试周期被拉长到5天。按现在人手和排期，是该先砍掉表现差的渠道把预算集中，还是补人手加预算抢量？",
+      "url": "https://www.baijing.cn/question/639550",
+      "sourceId": "baijing",
+      "publishedAt": "2026-12-20",
+      "lang": "zh",
+      "fetchedAt": "2026-12-21T09:46:01+08:00",
+      "aiStatus": "none",
+      "relevance": null
+    },
+    {
       "id": "draft-20261216-gamesindustry-a8d0a69748",
       "title": "Coin Master developer Moon Active reportedly cutting 200 jobs despite record revenue year",
       "excerpt": "Coin Master developer Moon Active is reportedly laying off around 200 employees, roughly 10% of its workforce. Read more",
@@ -85,5 +109,5 @@
       "relevance": null
     }
   ],
-  "updatedAt": "2026-12-20T09:37:18+08:00"
+  "updatedAt": "2026-12-21T09:46:01+08:00"
 }
