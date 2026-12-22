@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "id": "version-tasty-travels-us-71.0-2026-12-21",
+      "gameId": "tasty-travels",
+      "store": "us",
+      "version": "71.0",
+      "releasedAt": "2026-12-21",
+      "notes": "Minor bug fixes and improvements.",
+      "notesUrl": "https://apps.apple.com/us/app/tasty-travels-merge-game/id6471045672?uo=4",
+      "ratingCount": 68769,
+      "averageRating": 4.62226,
+      "highlights": [],
+      "fetchedAt": "2026-12-22T11:39:03+08:00"
+    },
+    {
       "id": "version-travel-town-us-2.12.1880-2026-12-20",
       "gameId": "travel-town",
       "store": "us",
@@ -846,5 +859,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-21T09:46:01+08:00"
+  "updatedAt": "2026-12-22T11:39:03+08:00"
 }
