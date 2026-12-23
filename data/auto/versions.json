@@ -1,6 +1,84 @@
 {
   "versions": [
     {
+      "id": "version-merge-survival-us-1.60.0-2026-12-23",
+      "gameId": "merge-survival",
+      "store": "us",
+      "version": "1.60.0",
+      "releasedAt": "2026-12-23",
+      "notes": "[1.60.0 Update]\n- Day 57 story and quests added\n- New events added\n- New packages added\n- New animal guests and resting areas added\n- Existing events and content improved\n- Quality-of-life improvements and bug fixes",
+      "notesUrl": "https://apps.apple.com/us/app/merge-survival-wasteland/id6443908990?uo=4",
+      "ratingCount": 5047,
+      "averageRating": 4.73806,
+      "highlights": [],
+      "fetchedAt": "2026-12-23T11:01:26+08:00"
+    },
+    {
+      "id": "version-gossip-harbor-cn-4.15.0-2026-12-23",
+      "gameId": "gossip-harbor",
+      "store": "cn",
+      "version": "4.15.0",
+      "releasedAt": "2026-12-23",
+      "notes": "每周五更新剧情！\n- 剧情更新：每周五更新剧情，来和凯莉一起探索浪尾镇的秘密吧！\n- 新活动：凯莉与奥利去姜饼村庄欢度节日，却意外变成了姜饼人！现在轮到元宝出手营救他们。探索这片冬日地图，帮元宝赶在圣诞节前，救出他心爱的人类伙伴。",
+      "notesUrl": "https://apps.apple.com/cn/app/%E6%B5%AA%E6%BC%AB%E9%A4%90%E5%8E%85-gossip-harbor/id6472696051?uo=4",
+      "ratingCount": 28022,
+      "averageRating": 4.63732,
+      "highlights": [],
+      "fetchedAt": "2026-12-23T11:01:26+08:00"
+    },
+    {
+      "id": "version-seaside-escape-us-2.12.0-2026-12-22",
+      "gameId": "seaside-escape",
+      "store": "us",
+      "version": "2.12.0",
+      "releasedAt": "2026-12-22",
+      "notes": "NEW CONTENT EVERY WEEK \n- Locations! Unlock a new location and its secrets!\n- Events! Spice up your gaming experience with this weeks' event!\n\nWe've also fixed bugs and added cool new features!",
+      "notesUrl": "https://apps.apple.com/us/app/seaside-escape-merge-story/id6443755785?uo=4",
+      "ratingCount": 32327,
+      "averageRating": 4.62826,
+      "highlights": [],
+      "fetchedAt": "2026-12-23T11:01:26+08:00"
+    },
+    {
+      "id": "version-merge-restaurant-us-2.40.29-2026-12-22",
+      "gameId": "merge-restaurant",
+      "store": "us",
+      "version": "2.40.29",
+      "releasedAt": "2026-12-22",
+      "notes": "- Bug fixes and optimizations",
+      "notesUrl": "https://apps.apple.com/us/app/merge-restaurant-makeover/id1561931423?uo=4",
+      "ratingCount": 18659,
+      "averageRating": 4.72732,
+      "highlights": [],
+      "fetchedAt": "2026-12-23T11:01:26+08:00"
+    },
+    {
+      "id": "version-merge-county-us-v5.18.0-2026-12-22",
+      "gameId": "merge-county",
+      "store": "us",
+      "version": "v5.18.0",
+      "releasedAt": "2026-12-22",
+      "notes": "Welcome to Newburyton, where there’s something fun happening every day!\nThere are new events coming, full of unique stories and friendly new characters for you to meet!\nUpdate your game now to enjoy all the fun to be had in Merge County!\nYou don’t want to miss it!",
+      "notesUrl": "https://apps.apple.com/us/app/merge-county/id1586279379?uo=4",
+      "ratingCount": 24443,
+      "averageRating": 4.76333,
+      "highlights": [],
+      "fetchedAt": "2026-12-23T11:01:26+08:00"
+    },
+    {
+      "id": "version-gossip-harbor-us-4.15.0-2026-12-22",
+      "gameId": "gossip-harbor",
+      "store": "us",
+      "version": "4.15.0",
+      "releasedAt": "2026-12-22",
+      "notes": "NEW EPISODE EVERY FRIDAY!\n- NEW EPISODE: With new chapter updates every Friday; follow Quinn as she exposes secrets and solves puzzles.\n- NEW EVENT:Visit Calendra, the Twelfth Moon. Join Quinn, Colton, and Sophia as they travel through the celestial clouds. Explore by collecting points and unlocking exclusive decorations to complete the event.",
+      "notesUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294?uo=4",
+      "ratingCount": 222075,
+      "averageRating": 4.62005,
+      "highlights": [],
+      "fetchedAt": "2026-12-23T11:01:26+08:00"
+    },
+    {
       "id": "version-tasty-travels-us-71.0-2026-12-21",
       "gameId": "tasty-travels",
       "store": "us",
@@ -859,5 +937,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T11:39:03+08:00"
+  "updatedAt": "2026-12-23T11:01:26+08:00"
 }
