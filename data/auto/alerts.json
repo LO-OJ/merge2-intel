@@ -1,6 +1,21 @@
 {
   "alerts": [
     {
+      "id": "alert-20261226-cn-app-kongge-zhijing-11.0-version",
+      "date": "2026-12-26",
+      "type": "version",
+      "country": "cn",
+      "gameId": "kongge-zhijing",
+      "appId": "6771265430",
+      "name": "空格之境",
+      "version": "11.0",
+      "rank": null,
+      "prevRank": null,
+      "confidence": "medium",
+      "summary": "空格之境 发布新版本 11.0（中国区），更新说明命中：活动。",
+      "sourceUrl": "https://apps.apple.com/cn/app/id6771265430"
+    },
+    {
       "id": "alert-20261225-cn-puzzle-grossing-gossip-harbor-top5",
       "date": "2026-12-25",
       "type": "top5",
@@ -715,5 +730,5 @@
       "sourceUrl": "https://apps.apple.com/us/app/id6618142292"
     }
   ],
-  "updatedAt": "2026-12-25T10:51:57+08:00"
+  "updatedAt": "2026-12-26T10:42:47+08:00"
 }
