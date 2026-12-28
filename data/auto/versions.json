@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "id": "version-travel-town-us-2.12.1890-2026-12-27",
+      "gameId": "travel-town",
+      "store": "us",
+      "version": "2.12.1890",
+      "releasedAt": "2026-12-27",
+      "notes": "Welcome to the latest update of Travel Town!\nWe’ve been busy improving the game and addressing bugs for you. \nEnjoy!",
+      "notesUrl": "https://apps.apple.com/us/app/travel-town-merge-adventure/id1521236603?uo=4",
+      "ratingCount": 199072,
+      "averageRating": 4.81424,
+      "highlights": [],
+      "fetchedAt": "2026-12-28T10:36:07+08:00"
+    },
+    {
       "id": "version-kongge-zhijing-cn-11.0-2026-12-25",
       "gameId": "kongge-zhijing",
       "store": "cn",
@@ -963,5 +976,5 @@
       "fetchedAt": "2026-11-03T16:07:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-27T10:10:43+08:00"
+  "updatedAt": "2026-12-28T10:36:07+08:00"
 }
