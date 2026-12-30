@@ -1,7 +1,7 @@
 {
   "latest": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "cn",
       "kindId": "casual-grossing",
       "kind": "topgrossingapplications",
@@ -28,21 +28,21 @@
         },
         {
           "rank": 4,
-          "appId": "1561105019",
-          "name": "捕鱼大咖-畅爽3D街机捕鱼游戏",
-          "publisher": "游酷盛世科技(北京)有限公司"
-        },
-        {
-          "rank": 5,
           "appId": "820847275",
           "name": "多乐够级",
           "publisher": "Beijing Pengqu Technology Co.,Ltd."
         },
         {
-          "rank": 6,
+          "rank": 5,
           "appId": "1665337957",
           "name": "鱼乐达人-王者捕鱼电玩街机打鱼游戏",
           "publisher": "CoolPlus Software (HongKong) Limited"
+        },
+        {
+          "rank": 6,
+          "appId": "1561105019",
+          "name": "捕鱼大咖-畅爽3D街机捕鱼游戏",
+          "publisher": "游酷盛世科技(北京)有限公司"
         },
         {
           "rank": 7,
@@ -58,15 +58,15 @@
         },
         {
           "rank": 9,
-          "appId": "6746321359",
-          "name": "我的花园世界",
-          "publisher": "厦门麟贝互娱科技有限公司"
-        },
-        {
-          "rank": 10,
           "appId": "1570403558",
           "name": "梦幻花园 - Gardenscapes",
           "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
+        },
+        {
+          "rank": 10,
+          "appId": "6746321359",
+          "name": "我的花园世界",
+          "publisher": "厦门麟贝互娱科技有限公司"
         },
         {
           "rank": 11,
@@ -76,15 +76,15 @@
         },
         {
           "rank": 12,
-          "appId": "6758614459",
-          "name": "肥鹅美食街",
-          "publisher": "北京豪腾创想科技有限公司"
+          "appId": "1504236603",
+          "name": "荒野乱斗",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
         },
         {
           "rank": 13,
-          "appId": "1570403223",
-          "name": "梦幻家园 - Homescapes",
-          "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
+          "appId": "6758614459",
+          "name": "肥鹅美食街",
+          "publisher": "北京豪腾创想科技有限公司"
         },
         {
           "rank": 14,
@@ -94,123 +94,123 @@
         },
         {
           "rank": 15,
+          "appId": "1570403223",
+          "name": "梦幻家园 - Homescapes",
+          "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
+        },
+        {
+          "rank": 16,
           "appId": "6776623426",
           "name": "星布谷地",
           "publisher": "miHoYo Games"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "appId": "6472696051",
           "name": "浪漫餐厅™-Gossip Harbor",
           "publisher": "柠檬曲奇"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "appId": "6746925059",
           "name": "皇冠斗地主-小团团力荐",
           "publisher": "弈趣玩科技(北京)有限公司"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "appId": "1020109860",
           "name": "皇家捕鱼电玩城-棋牌,轮盘,捕鱼,扑克游戏",
           "publisher": "International Games System Co., Ltd."
         },
         {
-          "rank": 19,
-          "appId": "1612426573",
-          "name": "梦想城镇 - Township",
-          "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
-        },
-        {
           "rank": 20,
-          "appId": "6443746197",
-          "name": "房东模拟器",
-          "publisher": "Shimmer Games Co., Ltd."
-        },
-        {
-          "rank": 21,
           "appId": "1492415639",
           "name": "指尖捕鱼-全民欢乐真人游戏",
           "publisher": "上海愉趣网络科技有限公司"
         },
         {
+          "rank": 21,
+          "appId": "6443746197",
+          "name": "房东模拟器",
+          "publisher": "Shimmer Games Co., Ltd."
+        },
+        {
           "rank": 22,
-          "appId": "6479696944",
-          "name": "欢乐钓鱼大师",
-          "publisher": "Ark Game Limited"
+          "appId": "1612426573",
+          "name": "梦想城镇 - Township",
+          "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
         },
         {
           "rank": 23,
-          "appId": "6739831341",
-          "name": "雷霆战机：集结",
-          "publisher": "爱乐游"
-        },
-        {
-          "rank": 24,
           "appId": "1563187313",
           "name": "海王捕鱼-官方版",
           "publisher": "Hainan Palm Entertainment Technology Co.,Ltd."
         },
         {
-          "rank": 25,
-          "appId": "6784163008",
-          "name": "俱乐大玩家",
-          "publisher": "光棱工作室"
-        },
-        {
-          "rank": 26,
-          "appId": "6789496517",
-          "name": "弹壳战机！",
-          "publisher": "北京猩球科技有限公司"
-        },
-        {
-          "rank": 27,
+          "rank": 24,
           "appId": "6740021287",
           "name": "假日乐消消",
           "publisher": "Shanghai Happy Elements Network Technology Development Co., Ltd."
         },
         {
-          "rank": 28,
+          "rank": 25,
+          "appId": "6739831341",
+          "name": "雷霆战机：集结",
+          "publisher": "爱乐游"
+        },
+        {
+          "rank": 26,
           "appId": "6746738620",
           "name": "一路狂飙",
           "publisher": "SHI YI NETWORK TECHNOLOGY (SHANGHAI) CO., LTD"
         },
         {
-          "rank": 29,
-          "appId": "6740756173",
-          "name": "鹅鸭杀",
-          "publisher": "Chengdu Kingsoft Shiyou Zhuoli Technology Co., Ltd."
+          "rank": 27,
+          "appId": "6784163008",
+          "name": "俱乐大玩家",
+          "publisher": "光棱工作室"
         },
         {
-          "rank": 30,
-          "appId": "1504236603",
-          "name": "荒野乱斗",
-          "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
-        },
-        {
-          "rank": 31,
-          "appId": "1123876959",
-          "name": "保卫萝卜4",
-          "publisher": "Beijing Kai Luo Tian Xia Technology Co., Ltd."
-        },
-        {
-          "rank": 32,
+          "rank": 28,
           "appId": "6795378556",
           "name": "正中靶心2",
           "publisher": "北京金海部落文化有限公司"
         },
         {
-          "rank": 33,
-          "appId": "6449214722",
-          "name": "次神：光之觉醒-动作冒险休闲闯关游戏",
+          "rank": 29,
+          "appId": "1123876959",
+          "name": "保卫萝卜4",
+          "publisher": "Beijing Kai Luo Tian Xia Technology Co., Ltd."
+        },
+        {
+          "rank": 30,
+          "appId": "6479696944",
+          "name": "欢乐钓鱼大师",
           "publisher": "Ark Game Limited"
         },
         {
+          "rank": 31,
+          "appId": "6768190026",
+          "name": "甄嬛传",
+          "publisher": "雷霆信息"
+        },
+        {
+          "rank": 32,
+          "appId": "6789496517",
+          "name": "弹壳战机！",
+          "publisher": "北京猩球科技有限公司"
+        },
+        {
+          "rank": 33,
+          "appId": "1632570713",
+          "name": "乐鸿捕鱼-3D全民鸿运街机欢乐捕鱼高爆版",
+          "publisher": "Linzihuyu"
+        },
+        {
           "rank": 34,
-          "appId": "6748513887",
-          "name": "梦幻消除战",
-          "publisher": "GuangZhou Xishi Network Technology Company Limited"
+          "appId": "6449214722",
+          "name": "次神：光之觉醒-动作冒险休闲闯关游戏",
+          "publisher": "Ark Game Limited"
         },
         {
           "rank": 35,
@@ -220,45 +220,45 @@
         },
         {
           "rank": 36,
-          "appId": "1632570713",
-          "name": "乐鸿捕鱼-3D全民鸿运街机欢乐捕鱼高爆版",
-          "publisher": "Linzihuyu"
+          "appId": "6748513887",
+          "name": "梦幻消除战",
+          "publisher": "GuangZhou Xishi Network Technology Company Limited"
         },
         {
           "rank": 37,
-          "appId": "6755514242",
-          "name": "小镇派对",
-          "publisher": "上海趣滋滋网络科技有限公司"
+          "appId": "6740756173",
+          "name": "鹅鸭杀",
+          "publisher": "Chengdu Kingsoft Shiyou Zhuoli Technology Co., Ltd."
         },
         {
           "rank": 38,
-          "appId": "1061581971",
-          "name": "多乐升级",
-          "publisher": "Beijing Pengqu Technology Co.,Ltd."
-        },
-        {
-          "rank": 39,
           "appId": "1582427876",
           "name": "桃源深处有人家",
           "publisher": "Tencent Technology (Chengdu) Co., Ltd."
         },
         {
+          "rank": 39,
+          "appId": "6755514242",
+          "name": "小镇派对",
+          "publisher": "上海趣滋滋网络科技有限公司"
+        },
+        {
           "rank": 40,
-          "appId": "1669193324",
-          "name": "我的休闲时光",
-          "publisher": "Skydreams CO., LTD."
+          "appId": "1061581971",
+          "name": "多乐升级",
+          "publisher": "Beijing Pengqu Technology Co.,Ltd."
         },
         {
           "rank": 41,
-          "appId": "1628270358",
-          "name": "弹壳特攻队",
-          "publisher": "HABBY GAMES"
-        },
-        {
-          "rank": 42,
           "appId": "6811784868",
           "name": "小岛有晴天-治愈种田模拟经营",
           "publisher": "Wuhan DaYou Network Technology Co.,Ltd"
+        },
+        {
+          "rank": 42,
+          "appId": "1628270358",
+          "name": "弹壳特攻队",
+          "publisher": "HABBY GAMES"
         },
         {
           "rank": 43,
@@ -268,15 +268,15 @@
         },
         {
           "rank": 44,
-          "appId": "1548409008",
-          "name": "捕鱼大世界-3D街机千炮打鱼游戏",
-          "publisher": "SHI YI NETWORK TECHNOLOGY (SHANGHAI) CO., LTD"
+          "appId": "1020071295",
+          "name": "忍者必须死3",
+          "publisher": "杭州炎魂网络科技有限公司"
         },
         {
           "rank": 45,
-          "appId": "1508509620",
-          "name": "擎天战机",
-          "publisher": "同乐科技"
+          "appId": "1669193324",
+          "name": "我的休闲时光",
+          "publisher": "Skydreams CO., LTD."
         },
         {
           "rank": 46,
@@ -286,32 +286,32 @@
         },
         {
           "rank": 47,
-          "appId": "1020071295",
-          "name": "忍者必须死3",
-          "publisher": "杭州炎魂网络科技有限公司"
+          "appId": "1548409008",
+          "name": "捕鱼大世界-3D街机千炮打鱼游戏",
+          "publisher": "SHI YI NETWORK TECHNOLOGY (SHANGHAI) CO., LTD"
         },
         {
           "rank": 48,
+          "appId": "1508509620",
+          "name": "擎天战机",
+          "publisher": "同乐科技"
+        },
+        {
+          "rank": 49,
           "appId": "1262305832",
           "name": "猎鱼达人-在线街机高爆捕鱼游戏",
           "publisher": "SHI YI NETWORK TECHNOLOGY (SHANGHAI) CO., LTD"
         },
         {
-          "rank": 49,
-          "appId": "1184159988",
-          "name": "元气骑士",
-          "publisher": "泽阳 李"
-        },
-        {
           "rank": 50,
-          "appId": "1599425438",
-          "name": "奥比岛：梦想国度",
-          "publisher": "雷霆信息"
+          "appId": "6468249909",
+          "name": "四季合合",
+          "publisher": "Kunpo"
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "cn",
       "kindId": "overall-free",
       "kind": "topfreeapplications",
@@ -344,15 +344,15 @@
         },
         {
           "rank": 5,
-          "appId": "6459478672",
-          "name": "豆包 - 生活工作 AI 助手",
-          "publisher": "Beijing Chuntian Zhiyun Technology Co., Ltd."
+          "appId": "629774477",
+          "name": "芒果TV",
+          "publisher": "快乐阳光"
         },
         {
           "rank": 6,
-          "appId": "1605585211",
-          "name": "汽水音乐 - 随时听好歌",
-          "publisher": "Beijing Douyin Technology Co., Ltd."
+          "appId": "6459478672",
+          "name": "豆包 - 生活工作 AI 助手",
+          "publisher": "Beijing Chuntian Zhiyun Technology Co., Ltd."
         },
         {
           "rank": 7,
@@ -362,45 +362,45 @@
         },
         {
           "rank": 8,
+          "appId": "1605585211",
+          "name": "汽水音乐 - 随时听好歌",
+          "publisher": "Beijing Douyin Technology Co., Ltd."
+        },
+        {
+          "rank": 9,
           "appId": "6466733523",
           "name": "千问 - 阿里AI助手",
           "publisher": "Shanghai Zhixin Puhui Technology Co., Ltd."
         },
         {
-          "rank": 9,
+          "rank": 10,
           "appId": "583700738",
           "name": "中国移动（手机营业厅）",
           "publisher": "中移在线"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "appId": "6468941332",
           "name": "电子税务局",
           "publisher": "State Administration of Taxation"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "appId": "1458072671",
           "name": "剪映 - 抖音官方AI创作神器",
           "publisher": "深圳市脸萌科技有限公司"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "appId": "1435602536",
           "name": "多闪",
           "publisher": "Beijing Douyin Technology Co., Ltd."
         },
         {
-          "rank": 13,
+          "rank": 14,
           "appId": "1436002627",
           "name": "个人税费",
           "publisher": "State Administration of Taxation"
-        },
-        {
-          "rank": 14,
-          "appId": "629774477",
-          "name": "芒果TV",
-          "publisher": "快乐阳光"
         },
         {
           "rank": 15,
@@ -434,9 +434,9 @@
         },
         {
           "rank": 20,
-          "appId": "554499054",
-          "name": "滴滴-打车骑车顺风车火车票租车代驾送货加油充电",
-          "publisher": "滴滴出行(北京)网络平台技术有限公司"
+          "appId": "1468454200",
+          "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+          "publisher": "Beijing Zhending Technology Co., Ltd."
         },
         {
           "rank": 21,
@@ -446,63 +446,63 @@
         },
         {
           "rank": 22,
-          "appId": "461703208",
-          "name": "高德地图-高德打车,导航公交地铁出行",
-          "publisher": "AutoNavi Information Technology Co. Ltd."
-        },
-        {
-          "rank": 23,
-          "appId": "1468454200",
-          "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
-          "publisher": "Beijing Zhending Technology Co., Ltd."
-        },
-        {
-          "rank": 24,
-          "appId": "1039727169",
-          "name": "交管12123",
-          "publisher": "公安部交通管理科学研究所"
-        },
-        {
-          "rank": 25,
-          "appId": "1160172628",
-          "name": "夸克-AI旗舰应用",
-          "publisher": "广州市动悦信息技术有限公司"
-        },
-        {
-          "rank": 26,
           "appId": "513836029",
           "name": "中国电信-全国统一官方服务平台",
           "publisher": "CHINA TELECOM Corporation Ltd."
         },
         {
-          "rank": 27,
+          "rank": 23,
+          "appId": "1160172628",
+          "name": "夸克-AI旗舰应用",
+          "publisher": "广州市动悦信息技术有限公司"
+        },
+        {
+          "rank": 24,
+          "appId": "554499054",
+          "name": "滴滴-打车骑车顺风车火车票租车代驾送货加油充电",
+          "publisher": "滴滴出行(北京)网络平台技术有限公司"
+        },
+        {
+          "rank": 25,
+          "appId": "6798168719",
+          "name": "TufaTV",
+          "publisher": "岐周 郭"
+        },
+        {
+          "rank": 26,
           "appId": "547166701",
           "name": "百度网盘",
           "publisher": "Beijing Duyou Science and Technology Co.,Ltd."
         },
         {
+          "rank": 27,
+          "appId": "1039727169",
+          "name": "交管12123",
+          "publisher": "公安部交通管理科学研究所"
+        },
+        {
           "rank": 28,
-          "appId": "333206289",
-          "name": "支付宝-你的生活伙伴",
-          "publisher": "Alipay (Hangzhou) Technology Co., Ltd."
+          "appId": "461703208",
+          "name": "高德地图-高德打车,导航公交地铁出行",
+          "publisher": "AutoNavi Information Technology Co. Ltd."
         },
         {
           "rank": 29,
+          "appId": "1500526240",
+          "name": "醒图 - 全能修图神器",
+          "publisher": "深圳市脸萌科技有限公司"
+        },
+        {
+          "rank": 30,
           "appId": "423084029",
           "name": "美团-问美团，都安排",
           "publisher": "美团"
         },
         {
-          "rank": 30,
-          "appId": "6810959713",
-          "name": "CLIFF: AI Drama",
-          "publisher": "Netty Co., Ltd."
-        },
-        {
           "rank": 31,
-          "appId": "1500526240",
-          "name": "醒图 - 全能修图神器",
-          "publisher": "深圳市脸萌科技有限公司"
+          "appId": "1484048379",
+          "name": "腾讯会议-多人实时视频会议软件",
+          "publisher": "Tencent Technology (Shanghai) Company Limited"
         },
         {
           "rank": 32,
@@ -512,116 +512,116 @@
         },
         {
           "rank": 33,
-          "appId": "1012871328",
-          "name": "得物 - 得到美好事物",
-          "publisher": "Shanghai Dewu Information Group Co., Ltd."
-        },
-        {
-          "rank": 34,
-          "appId": "1044283059",
-          "name": "拼多多 - 多多买菜，百亿补贴",
-          "publisher": "上海寻梦信息技术有限公司"
-        },
-        {
-          "rank": 35,
-          "appId": "444934666",
-          "name": "QQ",
-          "publisher": "Tencent Technology (Shenzhen) Company Limited"
-        },
-        {
-          "rank": 36,
-          "appId": "1142110895",
-          "name": "抖音",
-          "publisher": "Beijing Douyin Technology Co., Ltd."
-        },
-        {
-          "rank": 37,
-          "appId": "741292507",
-          "name": "小红书 - 你的生活兴趣社区",
-          "publisher": "Xingin"
-        },
-        {
-          "rank": 38,
           "appId": "586871187",
           "name": "UC浏览器-随心搜·畅快看",
           "publisher": "UCWeb Mobile Private Limited"
         },
         {
-          "rank": 39,
-          "appId": "387682726",
-          "name": "淘宝-年货节！",
-          "publisher": "浙江淘宝网络有限公司"
+          "rank": 34,
+          "appId": "6810959713",
+          "name": "CLIFF: AI Drama",
+          "publisher": "Netty Co., Ltd."
         },
         {
-          "rank": 40,
-          "appId": "1484048379",
-          "name": "腾讯会议-多人实时视频会议软件",
-          "publisher": "Tencent Technology (Shanghai) Company Limited"
+          "rank": 35,
+          "appId": "1012871328",
+          "name": "得物 - 得到美好事物",
+          "publisher": "Shanghai Dewu Information Group Co., Ltd."
         },
         {
-          "rank": 41,
-          "appId": "1503466530",
-          "name": "迅雷-高速传输,网盘,4K原画",
-          "publisher": "深圳市迅雷网络技术有限公司"
+          "rank": 36,
+          "appId": "741292507",
+          "name": "小红书 - 你的生活兴趣社区",
+          "publisher": "Xingin"
         },
         {
-          "rank": 42,
+          "rank": 37,
           "appId": "388627783",
           "name": "扫描全能王-手机扫描仪 & PDF图片转文字",
           "publisher": "INTSIG Information Co., Ltd"
         },
         {
-          "rank": 43,
-          "appId": "440948110",
-          "name": "快手",
-          "publisher": "Beijing Kwai Technology Co., Ltd."
-        },
-        {
-          "rank": 44,
-          "appId": "1002355194",
-          "name": "转转-二手官方验",
-          "publisher": "Zhuanzhuan Co.,Ltd."
-        },
-        {
-          "rank": 45,
-          "appId": "414478124",
-          "name": "微信",
-          "publisher": "WeChat"
-        },
-        {
-          "rank": 46,
+          "rank": 38,
           "appId": "475966832",
           "name": "同程旅行-订酒店机票火车票,低价打车",
           "publisher": "Tongcheng Network Technology Co., Ltd."
         },
         {
-          "rank": 47,
-          "appId": "423514795",
-          "name": "中国工商银行",
-          "publisher": "Industrial and Commercial Bank of China"
+          "rank": 39,
+          "appId": "1503466530",
+          "name": "迅雷-高速传输,网盘,4K原画",
+          "publisher": "深圳市迅雷网络技术有限公司"
         },
         {
-          "rank": 48,
+          "rank": 40,
+          "appId": "333206289",
+          "name": "支付宝-你的生活伙伴",
+          "publisher": "Alipay (Hangzhou) Technology Co., Ltd."
+        },
+        {
+          "rank": 41,
+          "appId": "1002355194",
+          "name": "转转-二手官方验",
+          "publisher": "Zhuanzhuan Co.,Ltd."
+        },
+        {
+          "rank": 42,
+          "appId": "444934666",
+          "name": "QQ",
+          "publisher": "Tencent Technology (Shenzhen) Company Limited"
+        },
+        {
+          "rank": 43,
+          "appId": "1044283059",
+          "name": "拼多多 - 多多买菜，百亿补贴",
+          "publisher": "上海寻梦信息技术有限公司"
+        },
+        {
+          "rank": 44,
           "appId": "473225145",
           "name": "QQ邮箱",
           "publisher": "Tencent Technology (Shenzhen) Company Limited"
         },
         {
-          "rank": 49,
+          "rank": 45,
+          "appId": "440948110",
+          "name": "快手",
+          "publisher": "Beijing Kwai Technology Co., Ltd."
+        },
+        {
+          "rank": 46,
+          "appId": "6760764666",
+          "name": "椰子相机 - 打开就拍，拍完就发",
+          "publisher": "照熠信息科技(上海)有限公司"
+        },
+        {
+          "rank": 47,
+          "appId": "351091731",
+          "name": "大众点评 - 吃喝玩乐指南",
+          "publisher": "Hanhai Information Technology (Shanghai) Co.Ltd"
+        },
+        {
+          "rank": 48,
           "appId": "736536022",
           "name": "哔哩哔哩-弹幕番剧直播高清视频",
           "publisher": "bilibili"
         },
         {
+          "rank": 49,
+          "appId": "387682726",
+          "name": "淘宝-年货节！",
+          "publisher": "浙江淘宝网络有限公司"
+        },
+        {
           "rank": 50,
-          "appId": "1319071502",
-          "name": "今日水印相机-时间地点经纬度打卡拍照",
-          "publisher": "北京小嘿科技有限责任公司"
+          "appId": "423514795",
+          "name": "中国工商银行",
+          "publisher": "Industrial and Commercial Bank of China"
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "cn",
       "kindId": "overall-grossing",
       "kind": "topgrossingapplications",
@@ -630,15 +630,15 @@
       "entries": [
         {
           "rank": 1,
-          "appId": "1142110895",
-          "name": "抖音",
-          "publisher": "Beijing Douyin Technology Co., Ltd."
-        },
-        {
-          "rank": 2,
           "appId": "989673964",
           "name": "王者荣耀",
           "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
+        },
+        {
+          "rank": 2,
+          "appId": "1142110895",
+          "name": "抖音",
+          "publisher": "Beijing Douyin Technology Co., Ltd."
         },
         {
           "rank": 3,
@@ -654,45 +654,45 @@
         },
         {
           "rank": 5,
+          "appId": "1618911882",
+          "name": "恋与深空",
+          "publisher": "Paper Games"
+        },
+        {
+          "rank": 6,
           "appId": "458318329",
           "name": "腾讯视频-《喜人奇妙夜3》独播",
           "publisher": "Tencent Technology (Shenzhen) Company Limited"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "appId": "414603431",
           "name": "QQ音乐 - 听我想听",
           "publisher": "Tencent Technology (Shenzhen) Company Limited"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "appId": "333206289",
           "name": "支付宝-你的生活伙伴",
           "publisher": "Alipay (Hangzhou) Technology Co., Ltd."
         },
         {
-          "rank": 8,
+          "rank": 9,
           "appId": "393765873",
-          "name": "爱奇艺-《两京十五日》成毅领衔全网独播",
+          "name": "爱奇艺-《一年一度笑声大会》全网独播",
           "publisher": "iQiYi"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "appId": "590338362",
           "name": "网易云音乐-数亿音乐畅听",
           "publisher": "杭州网易云音乐科技有限公司"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "appId": "472208016",
           "name": "酷狗音乐 - 就是歌多",
           "publisher": "Guangzhou KuGou Technology CO. , LTD"
-        },
-        {
-          "rank": 11,
-          "appId": "1605585211",
-          "name": "汽水音乐 - 随时听好歌",
-          "publisher": "Beijing Douyin Technology Co., Ltd."
         },
         {
           "rank": 12,
@@ -702,9 +702,9 @@
         },
         {
           "rank": 13,
-          "appId": "1500526240",
-          "name": "醒图 - 全能修图神器",
-          "publisher": "深圳市脸萌科技有限公司"
+          "appId": "1605585211",
+          "name": "汽水音乐 - 随时听好歌",
+          "publisher": "Beijing Douyin Technology Co., Ltd."
         },
         {
           "rank": 14,
@@ -714,63 +714,63 @@
         },
         {
           "rank": 15,
-          "appId": "547166701",
-          "name": "百度网盘",
-          "publisher": "Beijing Duyou Science and Technology Co.,Ltd."
+          "appId": "1500526240",
+          "name": "醒图 - 全能修图神器",
+          "publisher": "深圳市脸萌科技有限公司"
         },
         {
           "rank": 16,
-          "appId": "6475668638",
-          "name": "燕云十六声",
-          "publisher": "网易移动游戏"
-        },
-        {
-          "rank": 17,
-          "appId": "791532221",
-          "name": "开心消消乐",
-          "publisher": "乐元素"
-        },
-        {
-          "rank": 18,
-          "appId": "6478492012",
-          "name": "无尽冬日",
-          "publisher": "Shanghai Qingdi Technology Company Limited"
-        },
-        {
-          "rank": 19,
           "appId": "887314963",
           "name": "BOSS直聘-招聘求职找工作招人",
           "publisher": "北京华品博睿网络技术有限公司"
         },
         {
+          "rank": 17,
+          "appId": "547166701",
+          "name": "百度网盘",
+          "publisher": "Beijing Duyou Science and Technology Co.,Ltd."
+        },
+        {
+          "rank": 18,
+          "appId": "1108397779",
+          "name": "命运-冠位指定（Fate/Grand Order）",
+          "publisher": "Wuhu Sharejoy Network Technology Co.Ltd"
+        },
+        {
+          "rank": 19,
+          "appId": "629774477",
+          "name": "芒果TV",
+          "publisher": "快乐阳光"
+        },
+        {
           "rank": 20,
+          "appId": "791532221",
+          "name": "开心消消乐",
+          "publisher": "乐元素"
+        },
+        {
+          "rank": 21,
+          "appId": "570060128",
+          "name": "多邻国Duolingo英语日语法语",
+          "publisher": "Duolingo"
+        },
+        {
+          "rank": 22,
           "appId": "336141475",
           "name": "优酷视频-《疾风劲草》全网独播",
           "publisher": "Youku.com Inc."
         },
         {
-          "rank": 21,
+          "rank": 23,
           "appId": "736536022",
           "name": "哔哩哔哩-弹幕番剧直播高清视频",
           "publisher": "bilibili"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "appId": "940547441",
           "name": "梦幻西游",
           "publisher": "网易移动游戏"
-        },
-        {
-          "rank": 23,
-          "appId": "6535673811",
-          "name": "无畏契约：源能行动",
-          "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
-        },
-        {
-          "rank": 24,
-          "appId": "570060128",
-          "name": "多邻国Duolingo英语日语法语",
-          "publisher": "Duolingo"
         },
         {
           "rank": 25,
@@ -780,51 +780,51 @@
         },
         {
           "rank": 26,
-          "appId": "629774477",
-          "name": "芒果TV",
-          "publisher": "快乐阳光"
+          "appId": "6535673811",
+          "name": "无畏契约：源能行动",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
         },
         {
           "rank": 27,
-          "appId": "6758007435",
-          "name": "三国志：王道天下",
-          "publisher": "Shanghai Hode Information Technology Co.,Ltd."
-        },
-        {
-          "rank": 28,
           "appId": "440948110",
           "name": "快手",
           "publisher": "Beijing Kwai Technology Co., Ltd."
         },
         {
+          "rank": 28,
+          "appId": "6475668638",
+          "name": "燕云十六声",
+          "publisher": "网易移动游戏"
+        },
+        {
           "rank": 29,
-          "appId": "955396648",
-          "name": "火影忍者",
-          "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
+          "appId": "6478492012",
+          "name": "无尽冬日",
+          "publisher": "Shanghai Qingdi Technology Company Limited"
         },
         {
           "rank": 30,
+          "appId": "6758007435",
+          "name": "三国志：王道天下",
+          "publisher": "Shanghai Hode Information Technology Co.,Ltd."
+        },
+        {
+          "rank": 31,
           "appId": "1467190251",
           "name": "原神",
           "publisher": "miHoYo Games"
         },
         {
-          "rank": 31,
-          "appId": "6459478672",
-          "name": "豆包 - 生活工作 AI 助手",
-          "publisher": "Beijing Chuntian Zhiyun Technology Co., Ltd."
-        },
-        {
           "rank": 32,
-          "appId": "444934666",
-          "name": "QQ",
-          "publisher": "Tencent Technology (Shenzhen) Company Limited"
+          "appId": "955396648",
+          "name": "火影忍者",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
         },
         {
           "rank": 33,
-          "appId": "1160172628",
-          "name": "夸克-AI旗舰应用",
-          "publisher": "广州市动悦信息技术有限公司"
+          "appId": "6459478672",
+          "name": "豆包 - 生活工作 AI 助手",
+          "publisher": "Beijing Chuntian Zhiyun Technology Co., Ltd."
         },
         {
           "rank": 34,
@@ -834,39 +834,39 @@
         },
         {
           "rank": 35,
-          "appId": "6474293468",
-          "name": "向僵尸开炮-尸潮来袭",
-          "publisher": "Hainan Shengchang Network Technology Co., Ltd."
+          "appId": "1160172628",
+          "name": "夸克-AI旗舰应用",
+          "publisher": "广州市动悦信息技术有限公司"
         },
         {
           "rank": 36,
+          "appId": "444934666",
+          "name": "QQ",
+          "publisher": "Tencent Technology (Shenzhen) Company Limited"
+        },
+        {
+          "rank": 37,
           "appId": "891616303",
           "name": "指尖四川麻将",
           "publisher": "Shenzhen Zen-Game Technology CO.,LTD"
         },
         {
-          "rank": 37,
-          "appId": "6466232155",
-          "name": "三国：谋定天下",
-          "publisher": "Shanghai Hode Information Technology Co.,Ltd."
+          "rank": 38,
+          "appId": "539988420",
+          "name": "他趣-主动就有故事",
+          "publisher": "Hubei Haibao Taqu Entertainment Technology Co., Ltd"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "appId": "6757172630",
           "name": "疯狂水世界",
           "publisher": "益世界网络科技(上海)有限公司"
         },
         {
-          "rank": 39,
-          "appId": "6503432459",
-          "name": "三国：冰河时代",
-          "publisher": "EVISTA PTE. LTD."
-        },
-        {
           "rank": 40,
-          "appId": "539988420",
-          "name": "他趣-主动就有故事",
-          "publisher": "Hubei Haibao Taqu Entertainment Technology Co., Ltd"
+          "appId": "741292507",
+          "name": "小红书 - 你的生活兴趣社区",
+          "publisher": "Xingin"
         },
         {
           "rank": 41,
@@ -876,62 +876,62 @@
         },
         {
           "rank": 42,
-          "appId": "586871187",
-          "name": "UC浏览器-随心搜·畅快看",
-          "publisher": "UCWeb Mobile Private Limited"
+          "appId": "6474293468",
+          "name": "向僵尸开炮-尸潮来袭",
+          "publisher": "Hainan Shengchang Network Technology Co., Ltd."
         },
         {
           "rank": 43,
-          "appId": "6752632961",
-          "name": "时尚百货城",
-          "publisher": "深圳市爱的番茄科技有限公司"
-        },
-        {
-          "rank": 44,
-          "appId": "741292507",
-          "name": "小红书 - 你的生活兴趣社区",
-          "publisher": "Xingin"
-        },
-        {
-          "rank": 45,
           "appId": "446324234",
           "name": "腾讯欢乐斗地主",
           "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
         },
         {
-          "rank": 46,
-          "appId": "432274380",
-          "name": "知乎",
-          "publisher": "Beijing Zhizhetianxia Technology Co., Ltd."
-        },
-        {
-          "rank": 47,
-          "appId": "388627783",
-          "name": "扫描全能王-手机扫描仪 & PDF图片转文字",
-          "publisher": "INTSIG Information Co., Ltd"
-        },
-        {
-          "rank": 48,
-          "appId": "1478101301",
-          "name": "金铲铲之战",
+          "rank": 44,
+          "appId": "1102305688",
+          "name": "王者营地",
           "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
         },
         {
-          "rank": 49,
+          "rank": 45,
+          "appId": "586871187",
+          "name": "UC浏览器-随心搜·畅快看",
+          "publisher": "UCWeb Mobile Private Limited"
+        },
+        {
+          "rank": 46,
+          "appId": "6748045272",
+          "name": "向末日开炮",
+          "publisher": "Dod Joy Co., Ltd."
+        },
+        {
+          "rank": 47,
           "appId": "1511854315",
           "name": "腾讯先锋-腾讯官方云游戏",
           "publisher": "Tencent Technology (Shanghai) Company Limited"
         },
         {
+          "rank": 48,
+          "appId": "1477031443",
+          "name": "抖音极速版",
+          "publisher": "Beijing Douyin Technology Co., Ltd."
+        },
+        {
+          "rank": 49,
+          "appId": "6752632961",
+          "name": "时尚百货城",
+          "publisher": "深圳市爱的番茄科技有限公司"
+        },
+        {
           "rank": 50,
-          "appId": "6748045272",
-          "name": "向末日开炮",
-          "publisher": "Dod Joy Co., Ltd."
+          "appId": "820847275",
+          "name": "多乐够级",
+          "publisher": "Beijing Pengqu Technology Co.,Ltd."
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "cn",
       "kindId": "puzzle-grossing",
       "kind": "topgrossingapplications",
@@ -1006,15 +1006,15 @@
         },
         {
           "rank": 12,
-          "appId": "1595861043",
-          "name": "梦幻水族箱 - Fishdom",
-          "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
-        },
-        {
-          "rank": 13,
           "appId": "1115609641",
           "name": "海滨消消乐",
           "publisher": "Shanghai Happy Elements Network Technology Development Co., Ltd."
+        },
+        {
+          "rank": 13,
+          "appId": "1595861043",
+          "name": "梦幻水族箱 - Fishdom",
+          "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
         },
         {
           "rank": 14,
@@ -1042,15 +1042,15 @@
         },
         {
           "rank": 18,
-          "appId": "6739773558",
-          "name": "梦幻庄园",
-          "publisher": "LT Fun Inc."
-        },
-        {
-          "rank": 19,
           "appId": "6742597160",
           "name": "植物大战僵尸3",
           "publisher": "Hainan Mengxing Technology Co.,Ltd"
+        },
+        {
+          "rank": 19,
+          "appId": "6739773558",
+          "name": "梦幻庄园",
+          "publisher": "LT Fun Inc."
         },
         {
           "rank": 20,
@@ -1060,21 +1060,21 @@
         },
         {
           "rank": 21,
-          "appId": "6474996515",
-          "name": "同盟神探-每周四案情更新",
-          "publisher": "Martian Interactive Entertainment Limited"
-        },
-        {
-          "rank": 22,
           "appId": "1644374326",
           "name": "羊了个羊：星球",
           "publisher": "Beijing Jianyou Technology Co., Ltd."
         },
         {
-          "rank": 23,
+          "rank": 22,
           "appId": "834878585",
           "name": "消灭星星全新版",
           "publisher": "ZPLAY (Beijing) Information Technology Co.,Ltd."
+        },
+        {
+          "rank": 23,
+          "appId": "1464496261",
+          "name": "花儿爱消除",
+          "publisher": "Shanghai Guyue Network Technology Co.,Ltd"
         },
         {
           "rank": 24,
@@ -1084,9 +1084,9 @@
         },
         {
           "rank": 25,
-          "appId": "1464496261",
-          "name": "花儿爱消除",
-          "publisher": "Shanghai Guyue Network Technology Co.,Ltd"
+          "appId": "1470559079",
+          "name": "吉祥棋牌斗地主移动版 - 欢乐单机游戏",
+          "publisher": "XZe Network Technology Co.,Ltd"
         },
         {
           "rank": 26,
@@ -1096,27 +1096,27 @@
         },
         {
           "rank": 27,
-          "appId": "1470559079",
-          "name": "吉祥棋牌斗地主移动版 - 欢乐单机游戏",
-          "publisher": "XZe Network Technology Co.,Ltd"
-        },
-        {
-          "rank": 28,
-          "appId": "1447072116",
-          "name": "梦境侦探",
-          "publisher": "DianDian Interactive (Beijing) Technology Ltd"
-        },
-        {
-          "rank": 29,
           "appId": "1290933887",
           "name": "巴达木斗地主-Badam Oyuni",
           "publisher": "Guangzhou Bawan Information Technology Co., Ltd."
         },
         {
-          "rank": 30,
+          "rank": 28,
+          "appId": "6474996515",
+          "name": "同盟神探-每周四案情更新",
+          "publisher": "Martian Interactive Entertainment Limited"
+        },
+        {
+          "rank": 29,
           "appId": "6740612457",
           "name": "喵呜庄园 - 猫咪餐厅动物治愈系游戏",
           "publisher": "Happy Bubble Information Technology Co., Ltd."
+        },
+        {
+          "rank": 30,
+          "appId": "1112044292",
+          "name": "牌乐门",
+          "publisher": "Hainan Golden Chess Entertainment Technology Co., Ltd."
         },
         {
           "rank": 31,
@@ -1126,9 +1126,9 @@
         },
         {
           "rank": 32,
-          "appId": "1112044292",
-          "name": "牌乐门",
-          "publisher": "Hainan Golden Chess Entertainment Technology Co., Ltd."
+          "appId": "1447072116",
+          "name": "梦境侦探",
+          "publisher": "DianDian Interactive (Beijing) Technology Ltd"
         },
         {
           "rank": 33,
@@ -1138,27 +1138,27 @@
         },
         {
           "rank": 34,
-          "appId": "6504469118",
-          "name": "管道梦工厂 - 小球冲冲冲 冒险大作战",
-          "publisher": "Mindscaplay"
+          "appId": "946323876",
+          "name": "新睿桥牌",
+          "publisher": "北京新睿桥科技有限公司"
         },
         {
           "rank": 35,
+          "appId": "6742775515",
+          "name": "长生：天机降世",
+          "publisher": "ShenYang WangKu Tech Co., Ltd"
+        },
+        {
+          "rank": 36,
           "appId": "1625660954",
           "name": "甜点消消-趣味合成家装",
           "publisher": "CreativeWorks"
         },
         {
-          "rank": 36,
-          "appId": "1664066060",
-          "name": "整理师的任务 - 货柜爱消除 收纳消除游戏",
-          "publisher": "Togother Many Information Technology Co, Ltd."
-        },
-        {
           "rank": 37,
-          "appId": "946323876",
-          "name": "新睿桥牌",
-          "publisher": "北京新睿桥科技有限公司"
+          "appId": "940292587",
+          "name": "探寻者记：迷城奇案",
+          "publisher": "Mytona"
         },
         {
           "rank": 38,
@@ -1168,21 +1168,21 @@
         },
         {
           "rank": 39,
-          "appId": "940292587",
-          "name": "探寻者记：迷城奇案",
-          "publisher": "Mytona"
-        },
-        {
-          "rank": 40,
           "appId": "6786576345",
           "name": "吃遍全宇宙",
           "publisher": "广州趣远网络科技有限公司"
         },
         {
+          "rank": 40,
+          "appId": "6504469118",
+          "name": "管道梦工厂 - 小球冲冲冲 冒险大作战",
+          "publisher": "Mindscaplay"
+        },
+        {
           "rank": 41,
-          "appId": "1582832845",
-          "name": "纪念碑谷",
-          "publisher": "ustwo games"
+          "appId": "1664066060",
+          "name": "整理师的任务 - 货柜爱消除 收纳消除游戏",
+          "publisher": "Togother Many Information Technology Co, Ltd."
         },
         {
           "rank": 42,
@@ -1192,56 +1192,56 @@
         },
         {
           "rank": 43,
+          "appId": "1582832845",
+          "name": "纪念碑谷",
+          "publisher": "ustwo games"
+        },
+        {
+          "rank": 44,
           "appId": "6756657026",
           "name": "高塔旅人-巴别塔圣歌",
           "publisher": "厦门快爆游网络科技有限公司"
         },
         {
-          "rank": 44,
-          "appId": "1538400094",
-          "name": "数独趣味闯关",
-          "publisher": "CreativeWorks"
-        },
-        {
           "rank": 45,
-          "appId": "6755811785",
-          "name": "暖暖庄园-拯救母女计划:休闲合成家装模拟经营游戏",
-          "publisher": "Shenzhen Erxiang Technology Co., Ltd."
-        },
-        {
-          "rank": 46,
-          "appId": "6443928984",
-          "name": "糖果精灵传奇-爱丽丝合合仙境",
-          "publisher": "HiPlay"
-        },
-        {
-          "rank": 47,
-          "appId": "6742775515",
-          "name": "长生：天机降世",
-          "publisher": "ShenYang WangKu Tech Co., Ltd"
-        },
-        {
-          "rank": 48,
           "appId": "6451040417",
           "name": "麦吉庄园",
           "publisher": "北京乐益时空科技有限公司"
         },
         {
-          "rank": 49,
-          "appId": "1180462385",
-          "name": "飞屋消消消-设计豪华飞艇",
-          "publisher": "柠檬微趣"
+          "rank": 46,
+          "appId": "1538400094",
+          "name": "数独趣味闯关",
+          "publisher": "CreativeWorks"
         },
         {
-          "rank": 50,
+          "rank": 47,
+          "appId": "6443928984",
+          "name": "糖果精灵传奇-爱丽丝合合仙境",
+          "publisher": "HiPlay"
+        },
+        {
+          "rank": 48,
+          "appId": "1228556144",
+          "name": "趣掼蛋-惯蛋正宗官方玩法",
+          "publisher": "日游网络"
+        },
+        {
+          "rank": 49,
           "appId": "6470335925",
           "name": "豆豆的村庄",
           "publisher": "LT Fun Inc."
+        },
+        {
+          "rank": 50,
+          "appId": "6755811785",
+          "name": "暖暖庄园-拯救母女计划:休闲合成家装模拟经营游戏",
+          "publisher": "Shenzhen Erxiang Technology Co., Ltd."
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "jp",
       "kindId": "casual-grossing",
       "kind": "topgrossingapplications",
@@ -1262,15 +1262,15 @@
         },
         {
           "rank": 3,
-          "appId": "6767834940",
-          "name": "トップロード",
-          "publisher": "GAME SPARK PTE. LTD."
-        },
-        {
-          "rank": 4,
           "appId": "1176027022",
           "name": "トゥーンブラスト",
           "publisher": "Peak Games"
+        },
+        {
+          "rank": 4,
+          "appId": "6767834940",
+          "name": "トップロード",
+          "publisher": "GAME SPARK PTE. LTD."
         },
         {
           "rank": 5,
@@ -1316,21 +1316,21 @@
         },
         {
           "rank": 12,
-          "appId": "1229016807",
-          "name": "ブロスタ",
-          "publisher": "Supercell"
-        },
-        {
-          "rank": 13,
           "appId": "1606549505",
           "name": "ロイヤルキングダム (Royal Kingdom)",
           "publisher": "Dream Games"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "appId": "6741567125",
           "name": "モンスターサバイバル",
           "publisher": "Farlight Games"
+        },
+        {
+          "rank": 14,
+          "appId": "1229016807",
+          "name": "ブロスタ",
+          "publisher": "Supercell"
         },
         {
           "rank": 15,
@@ -1340,9 +1340,9 @@
         },
         {
           "rank": 16,
-          "appId": "553834731",
-          "name": "キャンディークラッシュ",
-          "publisher": "King"
+          "appId": "6765637031",
+          "name": "ラグナロク：アドベンチャーズ",
+          "publisher": "GungHo Online Entertainment, Inc."
         },
         {
           "rank": 17,
@@ -1352,9 +1352,9 @@
         },
         {
           "rank": 18,
-          "appId": "6765637031",
-          "name": "ラグナロク：アドベンチャーズ",
-          "publisher": "GungHo Online Entertainment, Inc."
+          "appId": "553834731",
+          "name": "キャンディークラッシュ",
+          "publisher": "King"
         },
         {
           "rank": 19,
@@ -1364,21 +1364,21 @@
         },
         {
           "rank": 20,
+          "appId": "6742937695",
+          "name": "ペタペタペンギン団",
+          "publisher": "MOREFUN (H.K.) LIMITED"
+        },
+        {
+          "rank": 21,
           "appId": "6756044415",
           "name": "今生は恋より茶に生きる",
           "publisher": "FUNDOLL GLOBAL LIMITED"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "appId": "6749109552",
           "name": "X-Clash: サバイバル",
           "publisher": "9z Games(HK)"
-        },
-        {
-          "rank": 22,
-          "appId": "1556357398",
-          "name": "Pikmin Bloom",
-          "publisher": "Scopely Explore, Inc."
         },
         {
           "rank": 23,
@@ -1388,27 +1388,27 @@
         },
         {
           "rank": 24,
-          "appId": "6502820653",
-          "name": "アーチャー伝説2",
-          "publisher": "HABBY"
+          "appId": "1556357398",
+          "name": "Pikmin Bloom",
+          "publisher": "Scopely Explore, Inc."
         },
         {
           "rank": 25,
-          "appId": "6449094229",
-          "name": "マッチファクトリー(Match Factory)!",
-          "publisher": "Peak Games"
-        },
-        {
-          "rank": 26,
           "appId": "6618142292",
           "name": "フランベシェフ：マージ＆クッキング",
           "publisher": "Microfun Limited"
         },
         {
+          "rank": 26,
+          "appId": "6449094229",
+          "name": "マッチファクトリー(Match Factory)!",
+          "publisher": "Peak Games"
+        },
+        {
           "rank": 27,
-          "appId": "6742937695",
-          "name": "ペタペタペンギン団",
-          "publisher": "MOREFUN (H.K.) LIMITED"
+          "appId": "6736896540",
+          "name": "ハローキティ：マイドリームストア",
+          "publisher": "ACTGames Co., Ltd."
         },
         {
           "rank": 28,
@@ -1418,140 +1418,140 @@
         },
         {
           "rank": 29,
-          "appId": "6505052161",
-          "name": "ドタバタ王子くん",
-          "publisher": "Ark Game Limited"
-        },
-        {
-          "rank": 30,
           "appId": "6769314786",
           "name": "Food Hunt: Pixel Puzzle",
           "publisher": "FUNFINITY PTE. LTD"
         },
         {
+          "rank": 30,
+          "appId": "6502820653",
+          "name": "アーチャー伝説2",
+          "publisher": "HABBY"
+        },
+        {
           "rank": 31,
-          "appId": "6736896540",
-          "name": "ハローキティ：マイドリームストア",
-          "publisher": "ACTGames Co., Ltd."
-        },
-        {
-          "rank": 32,
-          "appId": "878506376",
-          "name": "LINE POP2 - 簡単マッチ3パズルゲーム",
-          "publisher": "LINE Corporation"
-        },
-        {
-          "rank": 33,
-          "appId": "6761531281",
-          "name": "マージ・デザート：復讐は蜜の味",
-          "publisher": "Century Games Innovation Pte. Ltd."
-        },
-        {
-          "rank": 34,
           "appId": "6742122160",
           "name": "TopTop(トップトップ): サクッと遊んで、パッと友達",
           "publisher": "MX INNOVATION PTE. LTD."
         },
         {
-          "rank": 35,
-          "appId": "6752886832",
-          "name": "ホテル・ミステリア",
+          "rank": 32,
+          "appId": "6761531281",
+          "name": "マージ・デザート：復讐は蜜の味",
           "publisher": "Century Games Innovation Pte. Ltd."
         },
         {
-          "rank": 36,
-          "appId": "6596745408",
-          "name": "ちいかわぽけっと",
-          "publisher": "Applibot Inc."
+          "rank": 33,
+          "appId": "6505052161",
+          "name": "ドタバタ王子くん",
+          "publisher": "Ark Game Limited"
         },
         {
-          "rank": 37,
+          "rank": 34,
+          "appId": "878506376",
+          "name": "LINE POP2 - 簡単マッチ3パズルゲーム",
+          "publisher": "LINE Corporation"
+        },
+        {
+          "rank": 35,
           "appId": "6831317859",
           "name": "お部屋片付け！",
           "publisher": "Circle Games"
         },
         {
-          "rank": 38,
+          "rank": 36,
           "appId": "895761422",
           "name": "LINE バブル2 - シューティングパズル",
           "publisher": "LINE Corporation"
         },
         {
-          "rank": 39,
-          "appId": "6789467258",
-          "name": "ダダエース",
-          "publisher": "Gorilla Games"
-        },
-        {
-          "rank": 40,
-          "appId": "6764201639",
-          "name": "にゃんこ銃士：放置育成RPG",
-          "publisher": "Neptune Company"
-        },
-        {
-          "rank": 41,
-          "appId": "406889139",
-          "name": "Coin Master - コインマスター",
-          "publisher": "Moon Active"
-        },
-        {
-          "rank": 42,
-          "appId": "6462012491",
-          "name": "ぽちゃガチョ！",
-          "publisher": "QCPlay Inc."
-        },
-        {
-          "rank": 43,
-          "appId": "6740043080",
-          "name": "Screwdom : ボルトパズルゲーム",
-          "publisher": "Zego Global Pte Ltd"
-        },
-        {
-          "rank": 44,
+          "rank": 37,
           "appId": "6444487398",
           "name": "マジックカード：Locked Rings",
           "publisher": "9z Games(HK)"
         },
         {
-          "rank": 45,
-          "appId": "6753738566",
-          "name": "HUNTER×HUNTER NEN×SURVIVOR",
-          "publisher": "Bushiroad Inc."
+          "rank": 38,
+          "appId": "6743205891",
+          "name": "聖霊伝説：最強への道",
+          "publisher": "Joy Net Games"
         },
         {
-          "rank": 46,
-          "appId": "6479595079",
-          "name": "セブンナイツ Re:BIRTH（セナリバ)",
-          "publisher": "Netmarble Corporation"
+          "rank": 39,
+          "appId": "6740043080",
+          "name": "Screwdom : ボルトパズルゲーム",
+          "publisher": "Zego Global Pte Ltd"
         },
         {
-          "rank": 47,
-          "appId": "6745761596",
-          "name": "Coin Master - Board Adventure",
-          "publisher": "Moon Active"
-        },
-        {
-          "rank": 48,
-          "appId": "6760998152",
-          "name": "Family Farm Merge",
+          "rank": 40,
+          "appId": "6752886832",
+          "name": "ホテル・ミステリア",
           "publisher": "Century Games Innovation Pte. Ltd."
         },
         {
-          "rank": 49,
+          "rank": 41,
+          "appId": "6596745408",
+          "name": "ちいかわぽけっと",
+          "publisher": "Applibot Inc."
+        },
+        {
+          "rank": 42,
+          "appId": "6789467258",
+          "name": "ダダエース",
+          "publisher": "Gorilla Games"
+        },
+        {
+          "rank": 43,
+          "appId": "406889139",
+          "name": "Coin Master - コインマスター",
+          "publisher": "Moon Active"
+        },
+        {
+          "rank": 44,
+          "appId": "6764201639",
+          "name": "にゃんこ銃士：放置育成RPG",
+          "publisher": "Neptune Company"
+        },
+        {
+          "rank": 45,
+          "appId": "1528941310",
+          "name": "ダダサバイバー",
+          "publisher": "HABBY"
+        },
+        {
+          "rank": 46,
           "appId": "6776621908",
           "name": "プチプラネット",
           "publisher": "COGNOSPHERE PTE. LTD."
         },
         {
+          "rank": 47,
+          "appId": "6740699102",
+          "name": "Hole It 3D",
+          "publisher": "SUPERSONIC STUDIOS LTD"
+        },
+        {
+          "rank": 48,
+          "appId": "6745761596",
+          "name": "Coin Master - Board Adventure",
+          "publisher": "Moon Active"
+        },
+        {
+          "rank": 49,
+          "appId": "6753738566",
+          "name": "HUNTER×HUNTER NEN×SURVIVOR",
+          "publisher": "Bushiroad Inc."
+        },
+        {
           "rank": 50,
-          "appId": "1528941310",
-          "name": "ダダサバイバー",
-          "publisher": "HABBY"
+          "appId": "6479595079",
+          "name": "セブンナイツ Re:BIRTH（セナリバ)",
+          "publisher": "Netmarble Corporation"
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "jp",
       "kindId": "overall-free",
       "kind": "topfreeapplications",
@@ -1566,9 +1566,9 @@
         },
         {
           "rank": 2,
-          "appId": "6450705058",
-          "name": "JRA公式｜競馬・競馬アプリ・競馬予想",
-          "publisher": "JRA"
+          "appId": "6587576438",
+          "name": "setlog",
+          "publisher": "new chat"
         },
         {
           "rank": 3,
@@ -1578,9 +1578,9 @@
         },
         {
           "rank": 4,
-          "appId": "6587576438",
-          "name": "setlog",
-          "publisher": "new chat"
+          "appId": "6450705058",
+          "name": "JRA公式｜競馬・競馬アプリ・競馬予想",
+          "publisher": "JRA"
         },
         {
           "rank": 5,
@@ -1620,129 +1620,129 @@
         },
         {
           "rank": 11,
-          "appId": "882477693",
-          "name": "U-NEXT - 映画やドラマ、アニメなどの動画が見放題",
-          "publisher": "U-NEXT Co.,Ltd."
-        },
-        {
-          "rank": 12,
-          "appId": "6471519217",
-          "name": "Bump（旧Zenly）",
-          "publisher": "amo"
-        },
-        {
-          "rank": 13,
           "appId": "6448176203",
           "name": "GoodShort(グッドショート)-ショートドラマいつでも",
           "publisher": "SINGAPORE NEW READING TECHNOLOGY PTE. LTD."
         },
         {
-          "rank": 14,
-          "appId": "1254341709",
-          "name": "GO タクシーが呼べるアプリ - AI予約・配車・迎車・決済",
-          "publisher": "GO Inc."
-        },
-        {
-          "rank": 15,
+          "rank": 12,
           "appId": "830340223",
           "name": "TVer(ティーバー) 民放公式テレビ配信サービス",
           "publisher": "TVer INC."
         },
         {
+          "rank": 13,
+          "appId": "6471519217",
+          "name": "Bump（旧Zenly）",
+          "publisher": "amo"
+        },
+        {
+          "rank": 14,
+          "appId": "882477693",
+          "name": "U-NEXT - 映画やドラマ、アニメなどの動画が見放題",
+          "publisher": "U-NEXT Co.,Ltd."
+        },
+        {
+          "rank": 15,
+          "appId": "1254341709",
+          "name": "GO タクシーが呼べるアプリ - AI予約・配車・迎車・決済",
+          "publisher": "GO Inc."
+        },
+        {
           "rank": 16,
-          "appId": "1416481094",
-          "name": "My SoftBank",
-          "publisher": "SoftBank Corp."
-        },
-        {
-          "rank": 17,
-          "appId": "6473753684",
-          "name": "Claude by Anthropic",
-          "publisher": "Anthropic PBC"
-        },
-        {
-          "rank": 18,
-          "appId": "290033990",
-          "name": "ホットペッパーグルメ",
-          "publisher": "Recruit Co.,Ltd."
-        },
-        {
-          "rank": 19,
           "appId": "6504849169",
           "name": "NetShort - 人気短編ドラマ",
           "publisher": "NETSTORY PTE. LTD."
         },
         {
+          "rank": 17,
+          "appId": "6762938223",
+          "name": "Piik",
+          "publisher": "Parallel Corp."
+        },
+        {
+          "rank": 18,
+          "appId": "1074866833",
+          "name": "ABEMA(アベマ) 新しい未来のTV",
+          "publisher": "株式会社AbemaTV"
+        },
+        {
+          "rank": 19,
+          "appId": "290033990",
+          "name": "ホットペッパーグルメ",
+          "publisher": "Recruit Co.,Ltd."
+        },
+        {
           "rank": 20,
-          "appId": "1496925861",
-          "name": "ゆうちょ通帳アプリ-銀行 アプリ",
-          "publisher": "Japan Post Bank Co., Ltd."
+          "appId": "6473753684",
+          "name": "Claude by Anthropic",
+          "publisher": "Anthropic PBC"
         },
         {
           "rank": 21,
-          "appId": "1476359069",
-          "name": "マイナアプリ（旧マイナポータルアプリ）",
-          "publisher": "デジタル庁"
+          "appId": "1416481094",
+          "name": "My SoftBank",
+          "publisher": "SoftBank Corp."
         },
         {
           "rank": 22,
-          "appId": "464562684",
-          "name": "netkeiba ネットケイバ",
-          "publisher": "NET DREAMERS CO., LTD"
-        },
-        {
-          "rank": 23,
-          "appId": "1667214457",
-          "name": "コメダ珈琲店",
-          "publisher": "KOMEDA CO.,LTD."
-        },
-        {
-          "rank": 24,
-          "appId": "6451037644",
-          "name": "マツキヨココカラ公式アプリ",
-          "publisher": "株式会社マツキヨココカラ&カンパニー"
-        },
-        {
-          "rank": 25,
-          "appId": "324684580",
-          "name": "Spotify: 音楽とポッドキャスト",
-          "publisher": "Spotify"
-        },
-        {
-          "rank": 26,
-          "appId": "1223471316",
-          "name": "Shop：追跡・購入・発見",
-          "publisher": "Shopify Inc."
-        },
-        {
-          "rank": 27,
-          "appId": "504542019",
-          "name": "ジーユー",
-          "publisher": "G.U.CO.,LTD"
-        },
-        {
-          "rank": 28,
           "appId": "1455195128",
           "name": "WINTICKET（ウィンチケット）-競輪/オートレース予想",
           "publisher": "WinTicket, Inc."
         },
         {
-          "rank": 29,
-          "appId": "6758320117",
-          "name": "ワン・ダイニング公式アプリ",
-          "publisher": "1&D CO., LTD."
+          "rank": 23,
+          "appId": "1434510930",
+          "name": "カラオケまねきねこ",
+          "publisher": "株式会社コシダカ"
         },
         {
-          "rank": 30,
+          "rank": 24,
+          "appId": "504542019",
+          "name": "ジーユー",
+          "publisher": "G.U.CO.,LTD"
+        },
+        {
+          "rank": 25,
+          "appId": "1496925861",
+          "name": "ゆうちょ通帳アプリ-銀行 アプリ",
+          "publisher": "Japan Post Bank Co., Ltd."
+        },
+        {
+          "rank": 26,
           "appId": "1113037275",
           "name": "スターバックス ジャパン公式モバイルアプリ",
           "publisher": "Starbucks Coffee Company"
         },
         {
+          "rank": 27,
+          "appId": "1644042837",
+          "name": "Hypic - 高画質 & AI 自然加工カメラ",
+          "publisher": "Bytedance Pte. Ltd"
+        },
+        {
+          "rank": 28,
+          "appId": "1523009390",
+          "name": "はま寿司",
+          "publisher": "HAMAZUSHI CO., LTD."
+        },
+        {
+          "rank": 29,
+          "appId": "6451037644",
+          "name": "マツキヨココカラ公式アプリ",
+          "publisher": "株式会社マツキヨココカラ&カンパニー"
+        },
+        {
+          "rank": 30,
+          "appId": "1500855883",
+          "name": "CapCut：動画＆写真エディター",
+          "publisher": "Bytedance Pte. Ltd"
+        },
+        {
           "rank": 31,
-          "appId": "6723876042",
-          "name": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
-          "publisher": "FLASH Co., Ltd."
+          "appId": "1667214457",
+          "name": "コメダ珈琲店",
+          "publisher": "KOMEDA CO.,LTD."
         },
         {
           "rank": 32,
@@ -1752,116 +1752,116 @@
         },
         {
           "rank": 33,
-          "appId": "1434510930",
-          "name": "カラオケまねきねこ",
-          "publisher": "株式会社コシダカ"
+          "appId": "324684580",
+          "name": "Spotify: 音楽とポッドキャスト",
+          "publisher": "Spotify"
         },
         {
           "rank": 34,
-          "appId": "1435783608",
-          "name": "PayPay",
-          "publisher": "PayPay Corporation"
+          "appId": "1223471316",
+          "name": "Shop：追跡・購入・発見",
+          "publisher": "Shopify Inc."
         },
         {
           "rank": 35,
-          "appId": "1523009390",
-          "name": "はま寿司",
-          "publisher": "HAMAZUSHI CO., LTD."
-        },
-        {
-          "rank": 36,
-          "appId": "422689480",
-          "name": "Gmail - Google のメール",
-          "publisher": "Google"
-        },
-        {
-          "rank": 37,
-          "appId": "1500855883",
-          "name": "CapCut：動画＆写真エディター",
-          "publisher": "Bytedance Pte. Ltd"
-        },
-        {
-          "rank": 38,
-          "appId": "535886823",
-          "name": "Google Chrome - ウェブブラウザ",
-          "publisher": "Google"
-        },
-        {
-          "rank": 39,
-          "appId": "6446901002",
-          "name": "Threads",
-          "publisher": "Instagram, Inc."
-        },
-        {
-          "rank": 40,
-          "appId": "1644042837",
-          "name": "Hypic - 高画質 & AI 自然加工カメラ",
-          "publisher": "Bytedance Pte. Ltd"
-        },
-        {
-          "rank": 41,
-          "appId": "284815942",
-          "name": "Google アプリ",
-          "publisher": "Google"
-        },
-        {
-          "rank": 42,
-          "appId": "585027354",
-          "name": "Google マップ",
-          "publisher": "Google"
-        },
-        {
-          "rank": 43,
-          "appId": "1542920778",
-          "name": "ahamo（アハモ）",
-          "publisher": "株式会社NTTドコモ"
-        },
-        {
-          "rank": 44,
-          "appId": "6466987025",
-          "name": "DAISOアプリ",
-          "publisher": "株式会社大創産業"
-        },
-        {
-          "rank": 45,
-          "appId": "333903271",
-          "name": "X",
-          "publisher": "X Corp."
-        },
-        {
-          "rank": 46,
           "appId": "1345275897",
           "name": "焼肉きんぐ公式アプリ",
           "publisher": "The Monogatari Corporation"
         },
         {
-          "rank": 47,
-          "appId": "1235601864",
-          "name": "TikTok ティックトック",
-          "publisher": "TikTok Ltd."
+          "rank": 36,
+          "appId": "6446901002",
+          "name": "Threads",
+          "publisher": "Instagram, Inc."
         },
         {
-          "rank": 48,
-          "appId": "1456118550",
-          "name": "バーガーキング Burger King",
-          "publisher": "Burger King Japan"
+          "rank": 37,
+          "appId": "1476359069",
+          "name": "マイナアプリ（旧マイナポータルアプリ）",
+          "publisher": "デジタル庁"
         },
         {
-          "rank": 49,
+          "rank": 38,
+          "appId": "1272481966",
+          "name": "CHARGESPOT チャージスポット スマホ充電レンタル",
+          "publisher": "INFORICH ASIA HONG KONG LIMITED"
+        },
+        {
+          "rank": 39,
+          "appId": "1542920778",
+          "name": "ahamo（アハモ）",
+          "publisher": "株式会社NTTドコモ"
+        },
+        {
+          "rank": 40,
+          "appId": "1527218749",
+          "name": "KAUCHE（カウシェ） - ショッピングアプリ",
+          "publisher": "KAUCHE, Inc."
+        },
+        {
+          "rank": 41,
+          "appId": "1435783608",
+          "name": "PayPay",
+          "publisher": "PayPay Corporation"
+        },
+        {
+          "rank": 42,
           "appId": "1001883210",
           "name": "majica～電子マネー公式アプリ～",
           "publisher": "PAN PACIFIC INTERNATIONAL HOLDINGS CORPORATION"
         },
         {
+          "rank": 43,
+          "appId": "1446075923",
+          "name": "Disney+",
+          "publisher": "Disney"
+        },
+        {
+          "rank": 44,
+          "appId": "1086719653",
+          "name": "スポーツブル（スポブル）",
+          "publisher": "SPORTS BULL CO., LTD."
+        },
+        {
+          "rank": 45,
+          "appId": "422689480",
+          "name": "Gmail - Google のメール",
+          "publisher": "Google"
+        },
+        {
+          "rank": 46,
+          "appId": "6466987025",
+          "name": "DAISOアプリ",
+          "publisher": "株式会社大創産業"
+        },
+        {
+          "rank": 47,
+          "appId": "535886823",
+          "name": "Google Chrome - ウェブブラウザ",
+          "publisher": "Google"
+        },
+        {
+          "rank": 48,
+          "appId": "333903271",
+          "name": "X",
+          "publisher": "X Corp."
+        },
+        {
+          "rank": 49,
+          "appId": "464562684",
+          "name": "netkeiba ネットケイバ",
+          "publisher": "NET DREAMERS CO., LTD"
+        },
+        {
           "rank": 50,
-          "appId": "1272481966",
-          "name": "CHARGESPOT チャージスポット スマホ充電レンタル",
-          "publisher": "INFORICH ASIA HONG KONG LIMITED"
+          "appId": "6723876042",
+          "name": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
+          "publisher": "FLASH Co., Ltd."
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "jp",
       "kindId": "overall-grossing",
       "kind": "topgrossingapplications",
@@ -1876,93 +1876,93 @@
         },
         {
           "rank": 2,
-          "appId": "1117270703",
-          "name": "eFootball™",
-          "publisher": "KONAMI"
-        },
-        {
-          "rank": 3,
           "appId": "6448311069",
           "name": "ChatGPT",
           "publisher": "OpenAI OpCo, LLC"
         },
         {
-          "rank": 4,
-          "appId": "544007664",
-          "name": "YouTube",
-          "publisher": "Google"
-        },
-        {
-          "rank": 5,
+          "rank": 3,
           "appId": "443904275",
           "name": "LINE",
           "publisher": "LINE Corporation"
         },
         {
+          "rank": 4,
+          "appId": "1117270703",
+          "name": "eFootball™",
+          "publisher": "KONAMI"
+        },
+        {
+          "rank": 5,
+          "appId": "544007664",
+          "name": "YouTube",
+          "publisher": "Google"
+        },
+        {
           "rank": 6,
-          "appId": "597088068",
-          "name": "LINEマンガ",
-          "publisher": "LINE Digital Frontier Corporation"
-        },
-        {
-          "rank": 7,
-          "appId": "1091496983",
-          "name": "ピッコマ",
-          "publisher": "Kakao piccoma Corp."
-        },
-        {
-          "rank": 8,
           "appId": "1235601864",
           "name": "TikTok ティックトック",
           "publisher": "TikTok Ltd."
         },
         {
+          "rank": 7,
+          "appId": "597088068",
+          "name": "LINEマンガ",
+          "publisher": "LINE Digital Frontier Corporation"
+        },
+        {
+          "rank": 8,
+          "appId": "1091496983",
+          "name": "ピッコマ",
+          "publisher": "Kakao piccoma Corp."
+        },
+        {
           "rank": 9,
-          "appId": "882477693",
-          "name": "U-NEXT - 映画やドラマ、アニメなどの動画が見放題",
-          "publisher": "U-NEXT Co.,Ltd."
-        },
-        {
-          "rank": 10,
-          "appId": "493470467",
-          "name": "パズル＆ドラゴンズ",
-          "publisher": "GungHo Online Entertainment, Inc."
-        },
-        {
-          "rank": 11,
-          "appId": "951627670",
-          "name": "ドラゴンボールZ ドッカンバトル",
-          "publisher": "Bandai Namco Entertainment Inc."
-        },
-        {
-          "rank": 12,
           "appId": "570060128",
           "name": "Duolingo：英語のリスニングや、韓国語、中国語を学ぼう",
           "publisher": "Duolingo"
         },
         {
+          "rank": 10,
+          "appId": "882477693",
+          "name": "U-NEXT - 映画やドラマ、アニメなどの動画が見放題",
+          "publisher": "U-NEXT Co.,Ltd."
+        },
+        {
+          "rank": 11,
+          "appId": "1074866833",
+          "name": "ABEMA(アベマ) 新しい未来のTV",
+          "publisher": "株式会社AbemaTV"
+        },
+        {
+          "rank": 12,
+          "appId": "658511662",
+          "name": "モンスターストライク",
+          "publisher": "XFLAG, Inc."
+        },
+        {
           "rank": 13,
+          "appId": "493470467",
+          "name": "パズル＆ドラゴンズ",
+          "publisher": "GungHo Online Entertainment, Inc."
+        },
+        {
+          "rank": 14,
           "appId": "6444520814",
           "name": "モンスターハンターアウトランダーズ",
           "publisher": "Level Infinite"
         },
         {
-          "rank": 14,
-          "appId": "6443575749",
-          "name": "ホワイトアウト・サバイバル",
-          "publisher": "Century Games Pte. Ltd."
-        },
-        {
           "rank": 15,
-          "appId": "1325457827",
-          "name": "ウマ娘 プリティーダービー",
-          "publisher": "Cygames, Inc."
+          "appId": "6771716739",
+          "name": "バンドリ！アワーノーツ",
+          "publisher": "Bushiroad Inc."
         },
         {
           "rank": 16,
-          "appId": "1074866833",
-          "name": "ABEMA(アベマ) 新しい未来のTV",
-          "publisher": "株式会社AbemaTV"
+          "appId": "951627670",
+          "name": "ドラゴンボールZ ドッカンバトル",
+          "publisher": "Bandai Namco Entertainment Inc."
         },
         {
           "rank": 17,
@@ -1972,206 +1972,206 @@
         },
         {
           "rank": 18,
+          "appId": "6443575749",
+          "name": "ホワイトアウト・サバイバル",
+          "publisher": "Century Games Pte. Ltd."
+        },
+        {
+          "rank": 19,
+          "appId": "1325457827",
+          "name": "ウマ娘 プリティーダービー",
+          "publisher": "Cygames, Inc."
+        },
+        {
+          "rank": 20,
           "appId": "966142320",
           "name": "音楽 LINE MUSIC 最新の歌や曲・ミュージック多数！",
           "publisher": "LINE MUSIC CORPORATION"
         },
         {
-          "rank": 19,
-          "appId": "658511662",
-          "name": "モンスターストライク",
-          "publisher": "XFLAG, Inc."
-        },
-        {
-          "rank": 20,
-          "appId": "1551798277",
-          "name": "呪術廻戦 ファントムパレード",
-          "publisher": "Sumzap Inc."
-        },
-        {
           "rank": 21,
-          "appId": "1517980891",
-          "name": "パズル&サバイバル",
-          "publisher": "BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED"
-        },
-        {
-          "rank": 22,
-          "appId": "824116884",
-          "name": "ONE PIECE トレジャークルーズ",
-          "publisher": "Bandai Namco Entertainment Inc."
-        },
-        {
-          "rank": 23,
-          "appId": "6446659989",
-          "name": "学園アイドルマスター",
-          "publisher": "Bandai Namco Entertainment Inc."
-        },
-        {
-          "rank": 24,
-          "appId": "1015521325",
-          "name": "Fate/Grand Order",
-          "publisher": "Aniplex Inc."
-        },
-        {
-          "rank": 25,
-          "appId": "6739554056",
-          "name": "キングショット",
-          "publisher": "Century Games Pte. Ltd."
-        },
-        {
-          "rank": 26,
           "appId": "1482155847",
           "name": "ロイヤルマッチ（Royal Match)",
           "publisher": "Dream Games"
         },
         {
-          "rank": 27,
-          "appId": "724594093",
-          "name": "LINE：ディズニー ツムツム",
-          "publisher": "LINE Corporation"
+          "rank": 22,
+          "appId": "1551798277",
+          "name": "呪術廻戦 ファントムパレード",
+          "publisher": "Sumzap Inc."
         },
         {
-          "rank": 28,
-          "appId": "6756641135",
-          "name": "ホロライブドリームス",
-          "publisher": "QualiArts, Inc."
+          "rank": 23,
+          "appId": "1015521325",
+          "name": "Fate/Grand Order",
+          "publisher": "Aniplex Inc."
         },
         {
-          "rank": 29,
+          "rank": 24,
           "appId": "583376064",
           "name": "マッチングアプリ Pairs(ペアーズ) 出会い・恋活・婚活",
           "publisher": "eureka,Inc."
         },
         {
-          "rank": 30,
+          "rank": 25,
           "appId": "852801905",
           "name": "マッチングアプリ タップル",
           "publisher": "Tapple, Inc."
         },
         {
-          "rank": 31,
-          "appId": "6473753684",
-          "name": "Claude by Anthropic",
-          "publisher": "Anthropic PBC"
+          "rank": 26,
+          "appId": "1517980891",
+          "name": "パズル&サバイバル",
+          "publisher": "BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED"
         },
         {
-          "rank": 32,
+          "rank": 27,
           "appId": "1619030760",
           "name": "zeta（ゼタ） - AIストーリーチャット",
           "publisher": "Scatter Lab, Inc."
         },
         {
-          "rank": 33,
-          "appId": "1322310031",
-          "name": "ONE PIECE バウンティラッシュ - アクションゲーム",
+          "rank": 28,
+          "appId": "724594093",
+          "name": "LINE：ディズニー ツムツム",
+          "publisher": "LINE Corporation"
+        },
+        {
+          "rank": 29,
+          "appId": "824116884",
+          "name": "ONE PIECE トレジャークルーズ",
           "publisher": "Bandai Namco Entertainment Inc."
         },
         {
-          "rank": 34,
-          "appId": "852882903",
-          "name": "グランブルーファンタジー",
-          "publisher": "Cygames, Inc."
+          "rank": 30,
+          "appId": "6473753684",
+          "name": "Claude by Anthropic",
+          "publisher": "Anthropic PBC"
         },
         {
-          "rank": 35,
-          "appId": "1579464667",
-          "name": "Pokémon Sleep",
-          "publisher": "The Pokemon Company"
+          "rank": 31,
+          "appId": "6446659989",
+          "name": "学園アイドルマスター",
+          "publisher": "Bandai Namco Entertainment Inc."
         },
         {
-          "rank": 36,
-          "appId": "6767834940",
-          "name": "トップロード",
-          "publisher": "GAME SPARK PTE. LTD."
-        },
-        {
-          "rank": 37,
-          "appId": "1164400646",
-          "name": "#コンパス【戦闘摂理解析システム】",
-          "publisher": "NHN PlayArt 株式会社"
-        },
-        {
-          "rank": 38,
-          "appId": "389801252",
-          "name": "Instagram",
-          "publisher": "Instagram, Inc."
-        },
-        {
-          "rank": 39,
+          "rank": 32,
           "appId": "1080235090",
           "name": "マッチングアプリ with(ウィズ) -出会い/恋活/婚活",
           "publisher": "with, Inc."
         },
         {
-          "rank": 40,
+          "rank": 33,
           "appId": "1176027022",
           "name": "トゥーンブラスト",
           "publisher": "Peak Games"
         },
         {
-          "rank": 41,
+          "rank": 34,
+          "appId": "1164400646",
+          "name": "#コンパス【戦闘摂理解析システム】",
+          "publisher": "NHN PlayArt 株式会社"
+        },
+        {
+          "rank": 35,
+          "appId": "6756641135",
+          "name": "ホロライブドリームス",
+          "publisher": "QualiArts, Inc."
+        },
+        {
+          "rank": 36,
+          "appId": "6739554056",
+          "name": "キングショット",
+          "publisher": "Century Games Pte. Ltd."
+        },
+        {
+          "rank": 37,
+          "appId": "389801252",
+          "name": "Instagram",
+          "publisher": "Instagram, Inc."
+        },
+        {
+          "rank": 38,
           "appId": "962194608",
           "name": "Google フォト",
           "publisher": "Google"
         },
         {
-          "rank": 42,
-          "appId": "6472019540",
-          "name": "Shadowverse: Worlds Beyond",
-          "publisher": "Cygames, Inc."
+          "rank": 39,
+          "appId": "6448786147",
+          "name": "ラストウォー：サバイバル",
+          "publisher": "FUNFLY PTE. LTD."
         },
         {
-          "rank": 43,
-          "appId": "6471045672",
-          "name": "グルメ・ジャーニー",
-          "publisher": "Century Games Pte. Ltd."
-        },
-        {
-          "rank": 44,
-          "appId": "6475757306",
-          "name": "Disney Solitaire ディズニー ソリティア",
-          "publisher": "SuperPlay"
-        },
-        {
-          "rank": 45,
+          "rank": 40,
           "appId": "547702041",
           "name": "Tinder (ティンダー) - 出会い・マッチングアプリ",
           "publisher": "Tinder LLC"
         },
         {
-          "rank": 46,
+          "rank": 41,
+          "appId": "6767834940",
+          "name": "トップロード",
+          "publisher": "GAME SPARK PTE. LTD."
+        },
+        {
+          "rank": 42,
+          "appId": "6443467980",
+          "name": "恋と深空",
+          "publisher": "INFOLD PTE. LTD."
+        },
+        {
+          "rank": 43,
           "appId": "549416492",
           "name": "Hulu / フールー 人気ドラマや映画、アニメなどが見放題",
           "publisher": "HJ Holdings, Inc."
         },
         {
+          "rank": 44,
+          "appId": "6471045672",
+          "name": "グルメ・ジャーニー",
+          "publisher": "Century Games Pte. Ltd."
+        },
+        {
+          "rank": 45,
+          "appId": "1322310031",
+          "name": "ONE PIECE バウンティラッシュ - アクションゲーム",
+          "publisher": "Bandai Namco Entertainment Inc."
+        },
+        {
+          "rank": 46,
+          "appId": "6762111285",
+          "name": "ホロライブ麻雀 -ホロじゃん-",
+          "publisher": "Aiming Inc."
+        },
+        {
           "rank": 47,
-          "appId": "6739554561",
-          "name": "信長の野望 真戦",
-          "publisher": "Qookka Entertainment Limited"
+          "appId": "6475757306",
+          "name": "Disney Solitaire ディズニー ソリティア",
+          "publisher": "SuperPlay"
         },
         {
           "rank": 48,
-          "appId": "945241274",
-          "name": "FOD ドラマやアニメなどテレビの動画が見放題！見逃し配信も",
-          "publisher": "FujiTV"
-        },
-        {
-          "rank": 49,
-          "appId": "431946152",
-          "name": "Roblox (ロブロックス)",
-          "publisher": "Roblox Corporation"
-        },
-        {
-          "rank": 50,
           "appId": "1105855019",
           "name": "ガーデンスケイプ (Gardenscapes)",
           "publisher": "Playrix"
+        },
+        {
+          "rank": 49,
+          "appId": "6744629457",
+          "name": "キャラぷ - 物語はキミ次第・AIチャット",
+          "publisher": "Wrtn Technologies Japan Inc."
+        },
+        {
+          "rank": 50,
+          "appId": "6504849169",
+          "name": "NetShort - 人気短編ドラマ",
+          "publisher": "NETSTORY PTE. LTD."
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "jp",
       "kindId": "puzzle-grossing",
       "kind": "topgrossingapplications",
@@ -2234,15 +2234,15 @@
         },
         {
           "rank": 10,
-          "appId": "888615473",
-          "name": "LINE ポコポコ：3マッチパズルゲーム",
-          "publisher": "LINE Corporation"
-        },
-        {
-          "rank": 11,
           "appId": "6755455500",
           "name": "ハリウッドマージ",
           "publisher": "VoyagerOne"
+        },
+        {
+          "rank": 11,
+          "appId": "888615473",
+          "name": "LINE ポコポコ：3マッチパズルゲーム",
+          "publisher": "LINE Corporation"
         },
         {
           "rank": 12,
@@ -2264,21 +2264,21 @@
         },
         {
           "rank": 15,
-          "appId": "553834731",
-          "name": "キャンディークラッシュ",
-          "publisher": "King"
-        },
-        {
-          "rank": 16,
           "appId": "6443755785",
           "name": "シーサイド エスケープ：マージ & ストーリー",
           "publisher": "Microfun Limited"
         },
         {
+          "rank": 16,
+          "appId": "553834731",
+          "name": "キャンディークラッシュ",
+          "publisher": "King"
+        },
+        {
           "rank": 17,
-          "appId": "865817969",
-          "name": "ポコロンダンジョンズ",
-          "publisher": "Grenge, Inc."
+          "appId": "6503603603",
+          "name": "ミステリータウン：マージゲーム (Mystery Town)",
+          "publisher": "Cedar Games Studio"
         },
         {
           "rank": 18,
@@ -2288,15 +2288,15 @@
         },
         {
           "rank": 19,
-          "appId": "6503603603",
-          "name": "ミステリータウン：マージゲーム (Mystery Town)",
-          "publisher": "Cedar Games Studio"
-        },
-        {
-          "rank": 20,
           "appId": "1643509748",
           "name": "マージクッキング テーマレストラン",
           "publisher": "Happibits"
+        },
+        {
+          "rank": 20,
+          "appId": "1032346221",
+          "name": "妖怪ウォッチ ぷにぷに",
+          "publisher": "Level-5 Inc."
         },
         {
           "rank": 21,
@@ -2306,9 +2306,9 @@
         },
         {
           "rank": 22,
-          "appId": "1032346221",
-          "name": "妖怪ウォッチ ぷにぷに",
-          "publisher": "Level-5 Inc."
+          "appId": "865817969",
+          "name": "ポコロンダンジョンズ",
+          "publisher": "Grenge, Inc."
         },
         {
           "rank": 23,
@@ -2324,21 +2324,21 @@
         },
         {
           "rank": 25,
-          "appId": "6449094229",
-          "name": "マッチファクトリー(Match Factory)!",
-          "publisher": "Peak Games"
-        },
-        {
-          "rank": 26,
           "appId": "6618142292",
           "name": "フランベシェフ：マージ＆クッキング",
           "publisher": "Microfun Limited"
         },
         {
-          "rank": 27,
+          "rank": 26,
           "appId": "6464543369",
           "name": "コナステ メダルコーナー | コナミの メダルゲームが遊べる",
           "publisher": "KONAMI"
+        },
+        {
+          "rank": 27,
+          "appId": "6449094229",
+          "name": "マッチファクトリー(Match Factory)!",
+          "publisher": "Peak Games"
         },
         {
           "rank": 28,
@@ -2354,15 +2354,15 @@
         },
         {
           "rank": 30,
-          "appId": "6769314786",
-          "name": "Food Hunt: Pixel Puzzle",
-          "publisher": "FUNFINITY PTE. LTD"
-        },
-        {
-          "rank": 31,
           "appId": "6736896540",
           "name": "ハローキティ：マイドリームストア",
           "publisher": "ACTGames Co., Ltd."
+        },
+        {
+          "rank": 31,
+          "appId": "6769314786",
+          "name": "Food Hunt: Pixel Puzzle",
+          "publisher": "FUNFINITY PTE. LTD"
         },
         {
           "rank": 32,
@@ -2372,9 +2372,9 @@
         },
         {
           "rank": 33,
-          "appId": "878506376",
-          "name": "LINE POP2 - 簡単マッチ3パズルゲーム",
-          "publisher": "LINE Corporation"
+          "appId": "6747331078",
+          "name": "刀剣乱舞ぱずぎり",
+          "publisher": "EXNOA LLC"
         },
         {
           "rank": 34,
@@ -2390,9 +2390,9 @@
         },
         {
           "rank": 36,
-          "appId": "6752886832",
-          "name": "ホテル・ミステリア",
-          "publisher": "Century Games Innovation Pte. Ltd."
+          "appId": "878506376",
+          "name": "LINE POP2 - 簡単マッチ3パズルゲーム",
+          "publisher": "LINE Corporation"
         },
         {
           "rank": 37,
@@ -2408,80 +2408,80 @@
         },
         {
           "rank": 39,
-          "appId": "6462012491",
-          "name": "ぽちゃガチョ！",
-          "publisher": "QCPlay Inc."
-        },
-        {
-          "rank": 40,
           "appId": "6740043080",
           "name": "Screwdom : ボルトパズルゲーム",
           "publisher": "Zego Global Pte Ltd"
         },
         {
-          "rank": 41,
-          "appId": "496801169",
-          "name": "将棋ウォーズ",
-          "publisher": "HEROZ"
+          "rank": 40,
+          "appId": "778344884",
+          "name": "サモンズボード",
+          "publisher": "GungHo Online Entertainment, Inc."
         },
         {
-          "rank": 42,
+          "rank": 41,
           "appId": "6757140488",
           "name": "Sand Blocks: Drop Puzzle",
           "publisher": "Rollic Games"
         },
         {
+          "rank": 42,
+          "appId": "496801169",
+          "name": "将棋ウォーズ",
+          "publisher": "HEROZ"
+        },
+        {
           "rank": 43,
-          "appId": "6760998152",
-          "name": "Family Farm Merge",
+          "appId": "6752886832",
+          "name": "ホテル・ミステリア",
           "publisher": "Century Games Innovation Pte. Ltd."
         },
         {
           "rank": 44,
-          "appId": "6747331078",
-          "name": "刀剣乱舞ぱずぎり",
-          "publisher": "EXNOA LLC"
-        },
-        {
-          "rank": 45,
           "appId": "6740699102",
           "name": "Hole It 3D",
           "publisher": "SUPERSONIC STUDIOS LTD"
         },
         {
+          "rank": 45,
+          "appId": "6462012491",
+          "name": "ぽちゃガチョ！",
+          "publisher": "QCPlay Inc."
+        },
+        {
           "rank": 46,
+          "appId": "6760998152",
+          "name": "Family Farm Merge",
+          "publisher": "Century Games Innovation Pte. Ltd."
+        },
+        {
+          "rank": 47,
           "appId": "6752672568",
           "name": "Block Out! - Color Sort Puzzle",
           "publisher": "Grand Games A.Ş."
         },
         {
-          "rank": 47,
-          "appId": "1117841866",
-          "name": "エンパイア&パズル（エンパズ）：マッチ3RPG",
-          "publisher": "Small Giant Games"
-        },
-        {
           "rank": 48,
-          "appId": "1558803930",
-          "name": "Matching Story - Merge & Match",
-          "publisher": "VERTEX GAMES PTE. LTD."
-        },
-        {
-          "rank": 49,
           "appId": "850417475",
           "name": "キャンディークラッシュソーダ",
           "publisher": "King"
         },
         {
+          "rank": 49,
+          "appId": "1558803930",
+          "name": "Matching Story - Merge & Match",
+          "publisher": "VERTEX GAMES PTE. LTD."
+        },
+        {
           "rank": 50,
-          "appId": "6499209744",
-          "name": "マジックソート (Magic Sort!)",
-          "publisher": "Grand Games A.Ş."
+          "appId": "1117841866",
+          "name": "エンパイア&パズル（エンパズ）：マッチ3RPG",
+          "publisher": "Small Giant Games"
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "us",
       "kindId": "casual-grossing",
       "kind": "topgrossingapplications",
@@ -2532,27 +2532,27 @@
         },
         {
           "rank": 8,
-          "appId": "6449094229",
-          "name": "Match Factory!",
-          "publisher": "Peak Games"
-        },
-        {
-          "rank": 9,
           "appId": "6756058501",
           "name": "Jelly Busters: Puzzle Game",
           "publisher": "Moon Active"
         },
         {
-          "rank": 10,
-          "appId": "406889139",
-          "name": "Coin Master",
-          "publisher": "Moon Active"
+          "rank": 9,
+          "appId": "6449094229",
+          "name": "Match Factory!",
+          "publisher": "Peak Games"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "appId": "6471045672",
           "name": "Tasty Travels: Merge Game",
           "publisher": "Century Games Pte. Ltd."
+        },
+        {
+          "rank": 11,
+          "appId": "406889139",
+          "name": "Coin Master",
+          "publisher": "Moon Active"
         },
         {
           "rank": 12,
@@ -2562,21 +2562,21 @@
         },
         {
           "rank": 13,
-          "appId": "1195621598",
-          "name": "Homescapes: Cafe Makeover",
-          "publisher": "Playrix"
-        },
-        {
-          "rank": 14,
           "appId": "6831317859",
           "name": "Tidy Room!",
           "publisher": "Circle Games"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "appId": "6740699102",
           "name": "Hole It 3D",
           "publisher": "SUPERSONIC STUDIOS LTD"
+        },
+        {
+          "rank": 15,
+          "appId": "1195621598",
+          "name": "Homescapes: Cafe Makeover",
+          "publisher": "Playrix"
         },
         {
           "rank": 16,
@@ -2592,15 +2592,15 @@
         },
         {
           "rank": 18,
-          "appId": "6752672568",
-          "name": "Block Out! - Color Sort Puzzle",
-          "publisher": "Grand Games A.Ş."
+          "appId": "6757722046",
+          "name": "Butcher Hero: Monster Idle RPG",
+          "publisher": "MULTICAST GAMES LIMITED"
         },
         {
           "rank": 19,
-          "appId": "6740043080",
-          "name": "Screwdom",
-          "publisher": "Zego Global Pte Ltd"
+          "appId": "6752672568",
+          "name": "Block Out! - Color Sort Puzzle",
+          "publisher": "Grand Games A.Ş."
         },
         {
           "rank": 20,
@@ -2610,9 +2610,9 @@
         },
         {
           "rank": 21,
-          "appId": "6757722046",
-          "name": "Butcher Hero: Monster Idle RPG",
-          "publisher": "MULTICAST GAMES LIMITED"
+          "appId": "6740043080",
+          "name": "Screwdom",
+          "publisher": "Zego Global Pte Ltd"
         },
         {
           "rank": 22,
@@ -2676,33 +2676,33 @@
         },
         {
           "rank": 32,
-          "appId": "6752886832",
-          "name": "Hotel Legacy: Merge Game",
-          "publisher": "Century Games Innovation Pte. Ltd."
-        },
-        {
-          "rank": 33,
           "appId": "1558803930",
           "name": "Matching Story - Merge & Match",
           "publisher": "VERTEX GAMES PTE. LTD."
         },
         {
-          "rank": 34,
+          "rank": 33,
           "appId": "1607122287",
           "name": "Triple Match 3D",
           "publisher": "Boombox Games LTD"
         },
         {
-          "rank": 35,
-          "appId": "6443755785",
-          "name": "Seaside Escape®: Merge & Story",
-          "publisher": "Microfun Limited"
+          "rank": 34,
+          "appId": "6752886832",
+          "name": "Hotel Legacy: Merge Game",
+          "publisher": "Century Games Innovation Pte. Ltd."
         },
         {
-          "rank": 36,
+          "rank": 35,
           "appId": "6755455500",
           "name": "Hollywood Merge",
           "publisher": "VoyagerOne"
+        },
+        {
+          "rank": 36,
+          "appId": "6443755785",
+          "name": "Seaside Escape®: Merge & Story",
+          "publisher": "Microfun Limited"
         },
         {
           "rank": 37,
@@ -2718,21 +2718,21 @@
         },
         {
           "rank": 39,
+          "appId": "6446197181",
+          "name": "Glow Fashion Idol",
+          "publisher": "Crazy Labs"
+        },
+        {
+          "rank": 40,
           "appId": "6744812012",
           "name": "X-Clash: Survival Challenge",
           "publisher": "9z Games(HK)"
         },
         {
-          "rank": 40,
-          "appId": "6446005634",
-          "name": "Hunting Sniper",
-          "publisher": "SPARKS INFORMATION (SINGAPORE) PTE. LTD."
-        },
-        {
           "rank": 41,
-          "appId": "6446197181",
-          "name": "Glow Fashion Idol",
-          "publisher": "Crazy Labs"
+          "appId": "6739792763",
+          "name": "Jackpot Go: Slots Casino",
+          "publisher": "WISE WISHES STUDIO LIMITED"
         },
         {
           "rank": 42,
@@ -2742,21 +2742,21 @@
         },
         {
           "rank": 43,
-          "appId": "1229016807",
-          "name": "Brawl Stars",
-          "publisher": "Supercell"
-        },
-        {
-          "rank": 44,
           "appId": "1223338261",
           "name": "Solitaire Grand Harvest",
           "publisher": "Supertreat"
         },
         {
-          "rank": 45,
+          "rank": 44,
           "appId": "6829641290",
           "name": "BlockVerse: ColorBlast",
           "publisher": "EASY PLAY GAME TECHNOLOGY LIMITED"
+        },
+        {
+          "rank": 45,
+          "appId": "6446005634",
+          "name": "Hunting Sniper",
+          "publisher": "SPARKS INFORMATION (SINGAPORE) PTE. LTD."
         },
         {
           "rank": 46,
@@ -2766,32 +2766,32 @@
         },
         {
           "rank": 47,
-          "appId": "6739792763",
-          "name": "Jackpot Go: Slots Casino",
-          "publisher": "WISE WISHES STUDIO LIMITED"
-        },
-        {
-          "rank": 48,
-          "appId": "6760998152",
-          "name": "Family Farm Merge",
-          "publisher": "Century Games Innovation Pte. Ltd."
-        },
-        {
-          "rank": 49,
           "appId": "6746743297",
           "name": "Bus Fever Party!",
           "publisher": "Lumi Games"
         },
         {
-          "rank": 50,
+          "rank": 48,
           "appId": "1562817072",
           "name": "Mob Control",
           "publisher": "Voodoo"
+        },
+        {
+          "rank": 49,
+          "appId": "6760998152",
+          "name": "Family Farm Merge",
+          "publisher": "Century Games Innovation Pte. Ltd."
+        },
+        {
+          "rank": 50,
+          "appId": "1229016807",
+          "name": "Brawl Stars",
+          "publisher": "Supercell"
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "us",
       "kindId": "overall-free",
       "kind": "topfreeapplications",
@@ -2830,27 +2830,27 @@
         },
         {
           "rank": 6,
-          "appId": "6447582581",
-          "name": "Netflix Game Controller",
-          "publisher": "Netflix, Inc."
-        },
-        {
-          "rank": 7,
           "appId": "6448311069",
           "name": "ChatGPT",
           "publisher": "OpenAI OpCo, LLC"
         },
         {
-          "rank": 8,
-          "appId": "6754134922",
-          "name": "PineDrama - Short Dramas",
-          "publisher": "TikTok Ltd."
+          "rank": 7,
+          "appId": "6757905722",
+          "name": "MyTSA PreCheck ID",
+          "publisher": "Transportation Security Administration"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "appId": "6473753684",
           "name": "Claude by Anthropic",
           "publisher": "Anthropic PBC"
+        },
+        {
+          "rank": 9,
+          "appId": "6754134922",
+          "name": "PineDrama - Short Dramas",
+          "publisher": "TikTok Ltd."
         },
         {
           "rank": 10,
@@ -2860,15 +2860,15 @@
         },
         {
           "rank": 11,
-          "appId": "1500855883",
-          "name": "CapCut: Video & Photo Editor",
-          "publisher": "Bytedance Pte. Ltd"
+          "appId": "6447582581",
+          "name": "Netflix Game Controller",
+          "publisher": "Netflix, Inc."
         },
         {
           "rank": 12,
-          "appId": "990062908",
-          "name": "Aura Frames",
-          "publisher": "Aura Home, Inc."
+          "appId": "1500855883",
+          "name": "CapCut: Video & Photo Editor",
+          "publisher": "Bytedance Pte. Ltd"
         },
         {
           "rank": 13,
@@ -2878,45 +2878,45 @@
         },
         {
           "rank": 14,
-          "appId": "1488269261",
-          "name": "Whatnot: Shop, Sell, Connect",
-          "publisher": "Whatnot Inc."
-        },
-        {
-          "rank": 15,
-          "appId": "6757905722",
-          "name": "MyTSA PreCheck ID",
-          "publisher": "Transportation Security Administration"
-        },
-        {
-          "rank": 16,
           "appId": "6504849169",
           "name": "NetShort - Popular Dramas & TV",
           "publisher": "NETSTORY PTE. LTD."
         },
         {
-          "rank": 17,
-          "appId": "6800382207",
-          "name": "DFAS myPay",
-          "publisher": "Defense Finance & Accounting Service"
+          "rank": 15,
+          "appId": "1488269261",
+          "name": "Whatnot: Shop, Sell, Connect",
+          "publisher": "Whatnot Inc."
         },
         {
-          "rank": 18,
+          "rank": 16,
           "appId": "6477489729",
           "name": "Google Gemini",
           "publisher": "Google"
         },
         {
+          "rank": 17,
+          "appId": "1223471316",
+          "name": "Shop: Track, Pay, Discover",
+          "publisher": "Shopify Inc."
+        },
+        {
+          "rank": 18,
+          "appId": "284815942",
+          "name": "Google",
+          "publisher": "Google"
+        },
+        {
           "rank": 19,
-          "appId": "1666653815",
-          "name": "HBO Max: Stream Movies & TV",
-          "publisher": "WarnerMedia Global Digital Services, LLC"
+          "appId": "6446901002",
+          "name": "Threads",
+          "publisher": "Instagram, Inc."
         },
         {
           "rank": 20,
-          "appId": "1179744119",
-          "name": "Frameo",
-          "publisher": "Frameo A/S"
+          "appId": "6800382207",
+          "name": "DFAS myPay",
+          "publisher": "Defense Finance & Accounting Service"
         },
         {
           "rank": 21,
@@ -2926,81 +2926,81 @@
         },
         {
           "rank": 22,
-          "appId": "284815942",
-          "name": "Google",
-          "publisher": "Google"
-        },
-        {
-          "rank": 23,
-          "appId": "1223471316",
-          "name": "Shop: Track, Pay, Discover",
-          "publisher": "Shopify Inc."
-        },
-        {
-          "rank": 24,
           "appId": "422689480",
           "name": "Gmail - Email by Google",
           "publisher": "Google"
         },
         {
-          "rank": 25,
-          "appId": "310633997",
-          "name": "WhatsApp",
-          "publisher": "WhatsApp Inc."
+          "rank": 23,
+          "appId": "990062908",
+          "name": "Aura Frames",
+          "publisher": "Aura Home, Inc."
         },
         {
-          "rank": 26,
-          "appId": "835599320",
-          "name": "TikTok - Videos, Shop & LIVE",
-          "publisher": "TikTok Ltd."
-        },
-        {
-          "rank": 27,
-          "appId": "1054033219",
-          "name": "VIZIO Remote (Official)",
-          "publisher": "VIZIO"
-        },
-        {
-          "rank": 28,
-          "appId": "1438779037",
-          "name": "Skylight App",
-          "publisher": "Skylight Frame"
-        },
-        {
-          "rank": 29,
-          "appId": "333903271",
-          "name": "X",
-          "publisher": "X Corp."
-        },
-        {
-          "rank": 30,
-          "appId": "544007664",
-          "name": "YouTube",
-          "publisher": "Google"
-        },
-        {
-          "rank": 31,
+          "rank": 24,
           "appId": "338137227",
           "name": "Walmart: Shopping & Savings",
           "publisher": "Walmart"
         },
         {
-          "rank": 32,
-          "appId": "6446901002",
-          "name": "Threads",
-          "publisher": "Instagram, Inc."
+          "rank": 25,
+          "appId": "384830320",
+          "name": "Life360: Family Safety & GPS",
+          "publisher": "Life360"
         },
         {
-          "rank": 33,
+          "rank": 26,
+          "appId": "310633997",
+          "name": "WhatsApp",
+          "publisher": "WhatsApp Inc."
+        },
+        {
+          "rank": 27,
+          "appId": "585027354",
+          "name": "Google Maps",
+          "publisher": "Google"
+        },
+        {
+          "rank": 28,
+          "appId": "333903271",
+          "name": "X",
+          "publisher": "X Corp."
+        },
+        {
+          "rank": 29,
           "appId": "6445905219",
           "name": "DramaBox - Stream Drama Shorts",
           "publisher": "STORYMATRIX PTE. LTD."
         },
         {
-          "rank": 34,
+          "rank": 30,
+          "appId": "380200364",
+          "name": "MyTSA",
+          "publisher": "Transportation Security Administration"
+        },
+        {
+          "rank": 31,
+          "appId": "407558537",
+          "name": "Capital One Mobile",
+          "publisher": "Capital One"
+        },
+        {
+          "rank": 32,
           "appId": "518684914",
           "name": "Depop - Buy & Sell Clothes",
           "publisher": "Depop Ltd"
+        },
+        {
+          "rank": 33,
+          "appId": "535886823",
+          "name": "Google Chrome",
+          "publisher": "Google"
+        },
+        {
+          "rank": 34,
+          "appId": "1666653815",
+          "name": "HBO Max: Stream Movies & TV",
+          "publisher": "WarnerMedia Global Digital Services, LLC"
         },
         {
           "rank": 35,
@@ -3010,98 +3010,98 @@
         },
         {
           "rank": 36,
-          "appId": "535886823",
-          "name": "Google Chrome",
-          "publisher": "Google"
+          "appId": "835599320",
+          "name": "TikTok - Videos, Shop & LIVE",
+          "publisher": "TikTok Ltd."
         },
         {
           "rank": 37,
-          "appId": "585027354",
-          "name": "Google Maps",
-          "publisher": "Google"
-        },
-        {
-          "rank": 38,
-          "appId": "389801252",
-          "name": "Instagram",
-          "publisher": "Instagram, Inc."
-        },
-        {
-          "rank": 39,
-          "appId": "297606951",
-          "name": "Amazon Shopping",
-          "publisher": "AMZN Mobile LLC"
-        },
-        {
-          "rank": 40,
-          "appId": "284882215",
-          "name": "Facebook",
-          "publisher": "Meta Platforms, Inc."
-        },
-        {
-          "rank": 41,
-          "appId": "1625671285",
-          "name": "Bambu Handy",
-          "publisher": "上海轮廓科技有限公司"
-        },
-        {
-          "rank": 42,
-          "appId": "324684580",
-          "name": "Spotify: Music and Podcasts",
-          "publisher": "Spotify"
-        },
-        {
-          "rank": 43,
           "appId": "1636235979",
           "name": "ReelShort - Stream Drama & TV",
           "publisher": "NewLeaf Publishing"
         },
         {
-          "rank": 44,
-          "appId": "384830320",
-          "name": "Life360: Family Safety & GPS",
-          "publisher": "Life360"
+          "rank": 38,
+          "appId": "1510944943",
+          "name": "Cleanup: Phone Storage Cleaner",
+          "publisher": "CODEWAY TECHNOLOGIES - FZCO"
         },
         {
-          "rank": 45,
-          "appId": "6817187484",
-          "name": "Untraced: Find the Suspect",
-          "publisher": "XUAN TUNG NGO"
+          "rank": 39,
+          "appId": "1179744119",
+          "name": "Frameo",
+          "publisher": "Frameo A/S"
         },
         {
-          "rank": 46,
-          "appId": "944011620",
-          "name": "Amazon Alexa",
-          "publisher": "AMZN Mobile LLC"
+          "rank": 40,
+          "appId": "6768240254",
+          "name": "FreeDrama: Watch Short Stories",
+          "publisher": "Kuku Technologies Limited"
         },
         {
-          "rank": 47,
-          "appId": "1558240027",
-          "name": "Meta AI",
-          "publisher": "Meta Platforms, Inc."
-        },
-        {
-          "rank": 48,
-          "appId": "407558537",
-          "name": "Capital One Mobile",
-          "publisher": "Capital One"
-        },
-        {
-          "rank": 49,
-          "appId": "1632713844",
-          "name": "Kalshi: Trade Sports & Events",
-          "publisher": "KalshiEX LLC"
-        },
-        {
-          "rank": 50,
+          "rank": 41,
           "appId": "1064216828",
           "name": "Reddit",
           "publisher": "REDDIT, INC."
+        },
+        {
+          "rank": 42,
+          "appId": "1089294040",
+          "name": "Capital One Shopping: Save Now",
+          "publisher": "Wikibuy, LLC"
+        },
+        {
+          "rank": 43,
+          "appId": "1054033219",
+          "name": "VIZIO Remote (Official)",
+          "publisher": "VIZIO"
+        },
+        {
+          "rank": 44,
+          "appId": "1502936453",
+          "name": "LADDER Strength Training Plans",
+          "publisher": "Ladder Technologies, Inc."
+        },
+        {
+          "rank": 45,
+          "appId": "686449807",
+          "name": "Telegram Messenger",
+          "publisher": "Telegram FZ-LLC"
+        },
+        {
+          "rank": 46,
+          "appId": "6758667154",
+          "name": "VibeShort: AI Short Dramas",
+          "publisher": "AGILE QUADRANT MEDIA LIMITED"
+        },
+        {
+          "rank": 47,
+          "appId": "297606951",
+          "name": "Amazon Shopping",
+          "publisher": "AMZN Mobile LLC"
+        },
+        {
+          "rank": 48,
+          "appId": "1673567402",
+          "name": "Freecash - Get Rewarded",
+          "publisher": "Freecash - Get Paid Real Money"
+        },
+        {
+          "rank": 49,
+          "appId": "324684580",
+          "name": "Spotify: Music and Podcasts",
+          "publisher": "Spotify"
+        },
+        {
+          "rank": 50,
+          "appId": "983156458",
+          "name": "Microsoft Authenticator",
+          "publisher": "Microsoft Corporation"
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "us",
       "kindId": "overall-grossing",
       "kind": "topgrossingapplications",
@@ -3134,15 +3134,15 @@
         },
         {
           "rank": 5,
-          "appId": "431946152",
-          "name": "Roblox",
-          "publisher": "Roblox Corporation"
-        },
-        {
-          "rank": 6,
           "appId": "447188370",
           "name": "Snapchat",
           "publisher": "Snap, Inc."
+        },
+        {
+          "rank": 6,
+          "appId": "1508186374",
+          "name": "Peacock TV: Stream TV & Movies",
+          "publisher": "Peacock TV LLC"
         },
         {
           "rank": 7,
@@ -3152,9 +3152,9 @@
         },
         {
           "rank": 8,
-          "appId": "1508186374",
-          "name": "Peacock TV: Stream TV & Movies",
-          "publisher": "Peacock TV LLC"
+          "appId": "431946152",
+          "name": "Roblox",
+          "publisher": "Roblox Corporation"
         },
         {
           "rank": 9,
@@ -3176,21 +3176,21 @@
         },
         {
           "rank": 12,
+          "appId": "1446075923",
+          "name": "Disney+",
+          "publisher": "Disney"
+        },
+        {
+          "rank": 13,
           "appId": "1482155847",
           "name": "Royal Match",
           "publisher": "Dream Games"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "appId": "329913454",
           "name": "Crunchyroll",
           "publisher": "Crunchyroll, LLC"
-        },
-        {
-          "rank": 14,
-          "appId": "1438779037",
-          "name": "Skylight App",
-          "publisher": "Skylight Frame"
         },
         {
           "rank": 15,
@@ -3200,51 +3200,51 @@
         },
         {
           "rank": 16,
-          "appId": "1446075923",
-          "name": "Disney+",
-          "publisher": "Disney"
-        },
-        {
-          "rank": 17,
           "appId": "1623318294",
           "name": "Gossip Harbor®: Merge & Story",
           "publisher": "Microfun Limited"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "appId": "1500855883",
           "name": "CapCut: Video & Photo Editor",
           "publisher": "Bytedance Pte. Ltd"
         },
         {
-          "rank": 19,
-          "appId": "553834731",
-          "name": "Candy Crush Saga",
-          "publisher": "King"
-        },
-        {
-          "rank": 20,
-          "appId": "1017492454",
-          "name": "YouTube Music",
-          "publisher": "Google"
-        },
-        {
-          "rank": 21,
+          "rank": 18,
           "appId": "422689480",
           "name": "Gmail - Email by Google",
           "publisher": "Google"
         },
         {
-          "rank": 22,
+          "rank": 19,
+          "appId": "1017492454",
+          "name": "YouTube Music",
+          "publisher": "Google"
+        },
+        {
+          "rank": 20,
           "appId": "384830320",
           "name": "Life360: Family Safety & GPS",
           "publisher": "Life360"
         },
         {
-          "rank": 23,
+          "rank": 21,
+          "appId": "288429040",
+          "name": "LinkedIn: Job Search & Career",
+          "publisher": "LinkedIn Corporation"
+        },
+        {
+          "rank": 22,
           "appId": "284035177",
           "name": "Pandora: Music & Podcasts",
           "publisher": "Pandora Media, LLC"
+        },
+        {
+          "rank": 23,
+          "appId": "1438779037",
+          "name": "Skylight App",
+          "publisher": "Skylight Frame"
         },
         {
           "rank": 24,
@@ -3254,45 +3254,45 @@
         },
         {
           "rank": 25,
-          "appId": "288429040",
-          "name": "LinkedIn: Job Search & Career",
-          "publisher": "LinkedIn Corporation"
+          "appId": "553834731",
+          "name": "Candy Crush Saga",
+          "publisher": "King"
         },
         {
           "rank": 26,
-          "appId": "6739554056",
-          "name": "Kingshot",
-          "publisher": "Century Games Pte. Ltd."
-        },
-        {
-          "rank": 27,
           "appId": "547702041",
           "name": "Tinder Dating App: Date & Chat",
           "publisher": "Tinder LLC"
         },
         {
-          "rank": 28,
-          "appId": "6443575749",
-          "name": "Whiteout Survival",
-          "publisher": "Century Games Pte. Ltd."
+          "rank": 27,
+          "appId": "962194608",
+          "name": "Google Photos: Backup & Edit",
+          "publisher": "Google"
         },
         {
-          "rank": 29,
+          "rank": 28,
           "appId": "1636235979",
           "name": "ReelShort - Stream Drama & TV",
           "publisher": "NewLeaf Publishing"
         },
         {
-          "rank": 30,
+          "rank": 29,
           "appId": "545519333",
           "name": "Amazon Prime Video",
           "publisher": "AMZN Mobile LLC"
         },
         {
+          "rank": 30,
+          "appId": "379693831",
+          "name": "Audible: Audiobooks & Podcasts",
+          "publisher": "Audible, Inc."
+        },
+        {
           "rank": 31,
-          "appId": "962194608",
-          "name": "Google Photos: Backup & Edit",
-          "publisher": "Google"
+          "appId": "6739554056",
+          "name": "Kingshot",
+          "publisher": "Century Games Pte. Ltd."
         },
         {
           "rank": 32,
@@ -3302,45 +3302,45 @@
         },
         {
           "rank": 33,
-          "appId": "1606549505",
-          "name": "Royal Kingdom",
-          "publisher": "Dream Games"
-        },
-        {
-          "rank": 34,
-          "appId": "379693831",
-          "name": "Audible: Audiobooks & Podcasts",
-          "publisher": "Audible, Inc."
-        },
-        {
-          "rank": 35,
           "appId": "376510438",
           "name": "Hulu: Stream TV shows & movies",
           "publisher": "Hulu, LLC"
         },
         {
-          "rank": 36,
+          "rank": 34,
+          "appId": "6443575749",
+          "name": "Whiteout Survival",
+          "publisher": "Century Games Pte. Ltd."
+        },
+        {
+          "rank": 35,
           "appId": "6670324846",
           "name": "Grok",
           "publisher": "X Corp."
         },
         {
-          "rank": 37,
-          "appId": "686449807",
-          "name": "Telegram Messenger",
-          "publisher": "Telegram FZ-LLC"
-        },
-        {
-          "rank": 38,
+          "rank": 36,
           "appId": "327630330",
           "name": "Dropbox: Cloud Storage Backup",
           "publisher": "Dropbox, Inc."
         },
         {
+          "rank": 37,
+          "appId": "1606549505",
+          "name": "Royal Kingdom",
+          "publisher": "Dream Games"
+        },
+        {
+          "rank": 38,
+          "appId": "686449807",
+          "name": "Telegram Messenger",
+          "publisher": "Telegram FZ-LLC"
+        },
+        {
           "rank": 39,
-          "appId": "333903271",
-          "name": "X",
-          "publisher": "X Corp."
+          "appId": "897446215",
+          "name": "Canva: AI Video & Photo Editor",
+          "publisher": "Canva"
         },
         {
           "rank": 40,
@@ -3350,68 +3350,68 @@
         },
         {
           "rank": 41,
+          "appId": "333903271",
+          "name": "X",
+          "publisher": "X Corp."
+        },
+        {
+          "rank": 42,
           "appId": "6445905219",
           "name": "DramaBox - Stream Drama Shorts",
           "publisher": "STORYMATRIX PTE. LTD."
         },
         {
-          "rank": 42,
-          "appId": "897446215",
-          "name": "Canva: AI Video & Photo Editor",
-          "publisher": "Canva"
-        },
-        {
           "rank": 43,
-          "appId": "1149994032",
-          "name": "Facetune: Photo & Video Editor",
-          "publisher": "Lightricks Ltd."
-        },
-        {
-          "rank": 44,
-          "appId": "638689075",
-          "name": "Township",
-          "publisher": "Playrix"
-        },
-        {
-          "rank": 45,
           "appId": "1510944943",
           "name": "Cleanup: Phone Storage Cleaner",
           "publisher": "CODEWAY TECHNOLOGIES - FZCO"
         },
         {
-          "rank": 46,
+          "rank": 44,
           "appId": "1502936453",
           "name": "LADDER Strength Training Plans",
           "publisher": "Ladder Technologies, Inc."
         },
         {
-          "rank": 47,
+          "rank": 45,
+          "appId": "1149994032",
+          "name": "Facetune: Photo & Video Editor",
+          "publisher": "Lightricks Ltd."
+        },
+        {
+          "rank": 46,
           "appId": "595287172",
           "name": "Hinge Dating App: Match & Date",
           "publisher": "Hinge, Inc."
         },
         {
-          "rank": 48,
-          "appId": "1300146617",
-          "name": "Free Fire: Winterlands",
-          "publisher": "GARENA INTERNATIONAL I PRIVATE LIMITED"
-        },
-        {
-          "rank": 49,
-          "appId": "1105855019",
-          "name": "Gardenscapes",
-          "publisher": "Playrix"
-        },
-        {
-          "rank": 50,
+          "rank": 47,
           "appId": "672902340",
           "name": "onX Hunt: GPS Hunting Maps",
           "publisher": "onXmaps, Inc."
+        },
+        {
+          "rank": 48,
+          "appId": "638689075",
+          "name": "Township",
+          "publisher": "Playrix"
+        },
+        {
+          "rank": 49,
+          "appId": "341232718",
+          "name": "MyFitnessPal: Calorie Counter",
+          "publisher": "MyFitnessPal, Inc."
+        },
+        {
+          "rank": 50,
+          "appId": "1105855019",
+          "name": "Gardenscapes",
+          "publisher": "Playrix"
         }
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "country": "us",
       "kindId": "puzzle-grossing",
       "kind": "topgrossingapplications",
@@ -3456,27 +3456,27 @@
         },
         {
           "rank": 7,
-          "appId": "1176027022",
-          "name": "Toon Blast",
-          "publisher": "Peak Games"
-        },
-        {
-          "rank": 8,
           "appId": "307569751",
           "name": "NYT Games: Wordle & Crossword",
           "publisher": "The New York Times Company"
         },
         {
-          "rank": 9,
-          "appId": "6449094229",
-          "name": "Match Factory!",
+          "rank": 8,
+          "appId": "1176027022",
+          "name": "Toon Blast",
           "publisher": "Peak Games"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "appId": "6756058501",
           "name": "Jelly Busters: Puzzle Game",
           "publisher": "Moon Active"
+        },
+        {
+          "rank": 10,
+          "appId": "6449094229",
+          "name": "Match Factory!",
+          "publisher": "Peak Games"
         },
         {
           "rank": 11,
@@ -3492,21 +3492,21 @@
         },
         {
           "rank": 13,
-          "appId": "951627425",
-          "name": "DRAGON BALL Z DOKKAN BATTLE",
-          "publisher": "Bandai Namco Entertainment Inc."
-        },
-        {
-          "rank": 14,
-          "appId": "1195621598",
-          "name": "Homescapes: Cafe Makeover",
-          "publisher": "Playrix"
-        },
-        {
-          "rank": 15,
           "appId": "6831317859",
           "name": "Tidy Room!",
           "publisher": "Circle Games"
+        },
+        {
+          "rank": 14,
+          "appId": "6740699102",
+          "name": "Hole It 3D",
+          "publisher": "SUPERSONIC STUDIOS LTD"
+        },
+        {
+          "rank": 15,
+          "appId": "1195621598",
+          "name": "Homescapes: Cafe Makeover",
+          "publisher": "Playrix"
         },
         {
           "rank": 16,
@@ -3522,27 +3522,27 @@
         },
         {
           "rank": 18,
-          "appId": "6740699102",
-          "name": "Hole It 3D",
-          "publisher": "SUPERSONIC STUDIOS LTD"
-        },
-        {
-          "rank": 19,
           "appId": "6499209744",
           "name": "Magic Sort!",
           "publisher": "Grand Games A.Ş."
         },
         {
-          "rank": 20,
+          "rank": 19,
           "appId": "6755183085",
           "name": "Yarn Loop: Knit Puzzle",
           "publisher": "Combo Games"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "appId": "6752672568",
           "name": "Block Out! - Color Sort Puzzle",
           "publisher": "Grand Games A.Ş."
+        },
+        {
+          "rank": 21,
+          "appId": "6759763476",
+          "name": "Bus Traffic Fever!",
+          "publisher": "GOODROID,Inc."
         },
         {
           "rank": 22,
@@ -3552,9 +3552,9 @@
         },
         {
           "rank": 23,
-          "appId": "6759763476",
-          "name": "Bus Traffic Fever!",
-          "publisher": "GOODROID,Inc."
+          "appId": "951627425",
+          "name": "DRAGON BALL Z DOKKAN BATTLE",
+          "publisher": "Bandai Namco Entertainment Inc."
         },
         {
           "rank": 24,
@@ -3612,21 +3612,21 @@
         },
         {
           "rank": 33,
+          "appId": "6757140488",
+          "name": "Sand Blocks: Drop Puzzle",
+          "publisher": "Rollic Games"
+        },
+        {
+          "rank": 34,
           "appId": "6753862216",
           "name": "Foodstars: Merge & Cook",
           "publisher": "Happibits"
         },
         {
-          "rank": 34,
+          "rank": 35,
           "appId": "6503603603",
           "name": "Mystery Town: Merge Games",
           "publisher": "Cedar Games Studio"
-        },
-        {
-          "rank": 35,
-          "appId": "6757140488",
-          "name": "Sand Blocks: Drop Puzzle",
-          "publisher": "Rollic Games"
         },
         {
           "rank": 36,
@@ -3648,15 +3648,15 @@
         },
         {
           "rank": 39,
-          "appId": "6752886832",
-          "name": "Hotel Legacy: Merge Game",
-          "publisher": "Century Games Innovation Pte. Ltd."
-        },
-        {
-          "rank": 40,
           "appId": "1558803930",
           "name": "Matching Story - Merge & Match",
           "publisher": "VERTEX GAMES PTE. LTD."
+        },
+        {
+          "rank": 40,
+          "appId": "1607122287",
+          "name": "Triple Match 3D",
+          "publisher": "Boombox Games LTD"
         },
         {
           "rank": 41,
@@ -3666,21 +3666,21 @@
         },
         {
           "rank": 42,
-          "appId": "1607122287",
-          "name": "Triple Match 3D",
-          "publisher": "Boombox Games LTD"
+          "appId": "6752886832",
+          "name": "Hotel Legacy: Merge Game",
+          "publisher": "Century Games Innovation Pte. Ltd."
         },
         {
           "rank": 43,
-          "appId": "6443755785",
-          "name": "Seaside Escape®: Merge & Story",
-          "publisher": "Microfun Limited"
-        },
-        {
-          "rank": 44,
           "appId": "6755455500",
           "name": "Hollywood Merge",
           "publisher": "VoyagerOne"
+        },
+        {
+          "rank": 44,
+          "appId": "6443755785",
+          "name": "Seaside Escape®: Merge & Story",
+          "publisher": "Microfun Limited"
         },
         {
           "rank": 45,
@@ -3702,15 +3702,15 @@
         },
         {
           "rank": 48,
-          "appId": "6780891673",
-          "name": "Royal Smash! - Physics Puzzle",
-          "publisher": "Cypher Games"
-        },
-        {
-          "rank": 49,
           "appId": "6771674958",
           "name": "Yarn Sort - Wool Puzzle",
           "publisher": "Fuse Entertainment INC"
+        },
+        {
+          "rank": 49,
+          "appId": "6780891673",
+          "name": "Royal Smash! - Physics Puzzle",
+          "publisher": "Cypher Games"
         },
         {
           "rank": 50,
@@ -3722,6 +3722,450 @@
     }
   ],
   "top5": [
+    {
+      "date": "2026-12-30",
+      "country": "us",
+      "kindId": "puzzle-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "1482155847",
+          "name": "Royal Match",
+          "publisher": "Dream Games"
+        },
+        {
+          "rank": 2,
+          "appId": "1623318294",
+          "name": "Gossip Harbor®: Merge & Story",
+          "publisher": "Microfun Limited"
+        },
+        {
+          "rank": 3,
+          "appId": "553834731",
+          "name": "Candy Crush Saga",
+          "publisher": "King"
+        },
+        {
+          "rank": 4,
+          "appId": "1606549505",
+          "name": "Royal Kingdom",
+          "publisher": "Dream Games"
+        },
+        {
+          "rank": 5,
+          "appId": "638689075",
+          "name": "Township",
+          "publisher": "Playrix"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "us",
+      "kindId": "overall-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "6448311069",
+          "name": "ChatGPT",
+          "publisher": "OpenAI OpCo, LLC"
+        },
+        {
+          "rank": 2,
+          "appId": "544007664",
+          "name": "YouTube",
+          "publisher": "Google"
+        },
+        {
+          "rank": 3,
+          "appId": "835599320",
+          "name": "TikTok - Videos, Shop & LIVE",
+          "publisher": "TikTok Ltd."
+        },
+        {
+          "rank": 4,
+          "appId": "570060128",
+          "name": "Duolingo: Learn Languages",
+          "publisher": "Duolingo"
+        },
+        {
+          "rank": 5,
+          "appId": "447188370",
+          "name": "Snapchat",
+          "publisher": "Snap, Inc."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "us",
+      "kindId": "overall-free",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "6753807741",
+          "name": "frenzy - friends only",
+          "publisher": "Fire Apps Ltd"
+        },
+        {
+          "rank": 2,
+          "appId": "6760173601",
+          "name": "Muse from Meta",
+          "publisher": "Meta Platforms, Inc."
+        },
+        {
+          "rank": 3,
+          "appId": "6767364919",
+          "name": "Trump Accounts: Official App",
+          "publisher": "U.S. Department of the Treasury"
+        },
+        {
+          "rank": 4,
+          "appId": "6741796873",
+          "name": "TikTok Pro - Events",
+          "publisher": "TikTok Ltd."
+        },
+        {
+          "rank": 5,
+          "appId": "632064380",
+          "name": "Vinted: Pre-loved marketplace",
+          "publisher": "Vinted Limited"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "us",
+      "kindId": "casual-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "1482155847",
+          "name": "Royal Match",
+          "publisher": "Dream Games"
+        },
+        {
+          "rank": 2,
+          "appId": "1623318294",
+          "name": "Gossip Harbor®: Merge & Story",
+          "publisher": "Microfun Limited"
+        },
+        {
+          "rank": 3,
+          "appId": "553834731",
+          "name": "Candy Crush Saga",
+          "publisher": "King"
+        },
+        {
+          "rank": 4,
+          "appId": "1606549505",
+          "name": "Royal Kingdom",
+          "publisher": "Dream Games"
+        },
+        {
+          "rank": 5,
+          "appId": "638689075",
+          "name": "Township",
+          "publisher": "Playrix"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "jp",
+      "kindId": "puzzle-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "493470467",
+          "name": "パズル＆ドラゴンズ",
+          "publisher": "GungHo Online Entertainment, Inc."
+        },
+        {
+          "rank": 2,
+          "appId": "951627670",
+          "name": "ドラゴンボールZ ドッカンバトル",
+          "publisher": "Bandai Namco Entertainment Inc."
+        },
+        {
+          "rank": 3,
+          "appId": "1623318294",
+          "name": "ゴシップハーバー：マージ & ストーリー",
+          "publisher": "Microfun Limited"
+        },
+        {
+          "rank": 4,
+          "appId": "1482155847",
+          "name": "ロイヤルマッチ（Royal Match)",
+          "publisher": "Dream Games"
+        },
+        {
+          "rank": 5,
+          "appId": "724594093",
+          "name": "LINE：ディズニー ツムツム",
+          "publisher": "LINE Corporation"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "jp",
+      "kindId": "overall-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "940320341",
+          "name": "プロ野球スピリッツＡ",
+          "publisher": "KONAMI"
+        },
+        {
+          "rank": 2,
+          "appId": "6448311069",
+          "name": "ChatGPT",
+          "publisher": "OpenAI OpCo, LLC"
+        },
+        {
+          "rank": 3,
+          "appId": "443904275",
+          "name": "LINE",
+          "publisher": "LINE Corporation"
+        },
+        {
+          "rank": 4,
+          "appId": "1117270703",
+          "name": "eFootball™",
+          "publisher": "KONAMI"
+        },
+        {
+          "rank": 5,
+          "appId": "544007664",
+          "name": "YouTube",
+          "publisher": "Google"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "jp",
+      "kindId": "overall-free",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "6760173601",
+          "name": "Muse from Meta",
+          "publisher": "Meta Platforms, Inc."
+        },
+        {
+          "rank": 2,
+          "appId": "6587576438",
+          "name": "setlog",
+          "publisher": "new chat"
+        },
+        {
+          "rank": 3,
+          "appId": "1630058362",
+          "name": "はま楽",
+          "publisher": "HAMAZUSHI CO., LTD."
+        },
+        {
+          "rank": 4,
+          "appId": "6450705058",
+          "name": "JRA公式｜競馬・競馬アプリ・競馬予想",
+          "publisher": "JRA"
+        },
+        {
+          "rank": 5,
+          "appId": "1636275218",
+          "name": "IAM＜アイアム＞",
+          "publisher": "ShiftPlus Inc,"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "jp",
+      "kindId": "casual-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "1623318294",
+          "name": "ゴシップハーバー：マージ & ストーリー",
+          "publisher": "Microfun Limited"
+        },
+        {
+          "rank": 2,
+          "appId": "1482155847",
+          "name": "ロイヤルマッチ（Royal Match)",
+          "publisher": "Dream Games"
+        },
+        {
+          "rank": 3,
+          "appId": "1176027022",
+          "name": "トゥーンブラスト",
+          "publisher": "Peak Games"
+        },
+        {
+          "rank": 4,
+          "appId": "6767834940",
+          "name": "トップロード",
+          "publisher": "GAME SPARK PTE. LTD."
+        },
+        {
+          "rank": 5,
+          "appId": "6471045672",
+          "name": "グルメ・ジャーニー",
+          "publisher": "Century Games Pte. Ltd."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "cn",
+      "kindId": "puzzle-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "791532221",
+          "name": "开心消消乐",
+          "publisher": "乐元素"
+        },
+        {
+          "rank": 2,
+          "appId": "1570403558",
+          "name": "梦幻花园 - Gardenscapes",
+          "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
+        },
+        {
+          "rank": 3,
+          "appId": "1570403223",
+          "name": "梦幻家园 - Homescapes",
+          "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd"
+        },
+        {
+          "rank": 4,
+          "appId": "654897098",
+          "name": "天天爱消除",
+          "publisher": "Tencent Mobile Games"
+        },
+        {
+          "rank": 5,
+          "appId": "6472696051",
+          "name": "浪漫餐厅™-Gossip Harbor",
+          "publisher": "柠檬曲奇"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "cn",
+      "kindId": "overall-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "989673964",
+          "name": "王者荣耀",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd"
+        },
+        {
+          "rank": 2,
+          "appId": "1142110895",
+          "name": "抖音",
+          "publisher": "Beijing Douyin Technology Co., Ltd."
+        },
+        {
+          "rank": 3,
+          "appId": "414478124",
+          "name": "微信",
+          "publisher": "WeChat"
+        },
+        {
+          "rank": 4,
+          "appId": "1458072671",
+          "name": "剪映 - 抖音官方AI创作神器",
+          "publisher": "深圳市脸萌科技有限公司"
+        },
+        {
+          "rank": 5,
+          "appId": "1618911882",
+          "name": "恋与深空",
+          "publisher": "Paper Games"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "cn",
+      "kindId": "overall-free",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "1485191072",
+          "name": "抖音商城-下单返积分、退货包运费",
+          "publisher": "Beijing Douyin Technology Co., Ltd."
+        },
+        {
+          "rank": 2,
+          "appId": "6745890963",
+          "name": "红果漫剧 - 热门精彩漫剧",
+          "publisher": "Hainan Yuyue Technology Co., Ltd."
+        },
+        {
+          "rank": 3,
+          "appId": "6451407032",
+          "name": "红果短剧 - 好内容多品类随心看",
+          "publisher": "Beijing Bimo Liuxiang Technology Co., Ltd."
+        },
+        {
+          "rank": 4,
+          "appId": "1588080869",
+          "name": "国家网络身份认证",
+          "publisher": "中华人民共和国公安部"
+        },
+        {
+          "rank": 5,
+          "appId": "629774477",
+          "name": "芒果TV",
+          "publisher": "快乐阳光"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "country": "cn",
+      "kindId": "casual-grossing",
+      "entries": [
+        {
+          "rank": 1,
+          "appId": "791532221",
+          "name": "开心消消乐",
+          "publisher": "乐元素"
+        },
+        {
+          "rank": 2,
+          "appId": "6474293468",
+          "name": "向僵尸开炮-尸潮来袭",
+          "publisher": "Hainan Shengchang Network Technology Co., Ltd."
+        },
+        {
+          "rank": 3,
+          "appId": "6752632961",
+          "name": "时尚百货城",
+          "publisher": "深圳市爱的番茄科技有限公司"
+        },
+        {
+          "rank": 4,
+          "appId": "820847275",
+          "name": "多乐够级",
+          "publisher": "Beijing Pengqu Technology Co.,Ltd."
+        },
+        {
+          "rank": 5,
+          "appId": "1665337957",
+          "name": "鱼乐达人-王者捕鱼电玩街机打鱼游戏",
+          "publisher": "CoolPlus Software (HongKong) Limited"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "country": "us",
@@ -28366,6 +28810,10 @@
           [
             "2026-12-29",
             17
+          ],
+          [
+            "2026-12-30",
+            16
           ]
         ],
         "puzzle-grossing": [
@@ -28588,6 +29036,10 @@
           [
             "2026-12-29",
             2
+          ],
+          [
+            "2026-12-30",
+            2
           ]
         ],
         "casual-grossing": [
@@ -28809,6 +29261,10 @@
           ],
           [
             "2026-12-29",
+            2
+          ],
+          [
+            "2026-12-30",
             2
           ]
         ]
@@ -29034,6 +29490,10 @@
           [
             "2026-12-29",
             5
+          ],
+          [
+            "2026-12-30",
+            5
           ]
         ],
         "casual-grossing": [
@@ -29256,6 +29716,10 @@
           [
             "2026-12-29",
             16
+          ],
+          [
+            "2026-12-30",
+            17
           ]
         ]
       }
@@ -29482,6 +29946,10 @@
           [
             "2026-12-29",
             11
+          ],
+          [
+            "2026-12-30",
+            11
           ]
         ],
         "casual-grossing": [
@@ -29704,6 +30172,10 @@
           [
             "2026-12-29",
             11
+          ],
+          [
+            "2026-12-30",
+            10
           ]
         ]
       }
@@ -29929,6 +30401,10 @@
           ],
           [
             "2026-12-29",
+            24
+          ],
+          [
+            "2026-12-30",
             24
           ]
         ]
@@ -30156,6 +30632,10 @@
           [
             "2026-12-29",
             27
+          ],
+          [
+            "2026-12-30",
+            27
           ]
         ],
         "casual-grossing": [
@@ -30377,6 +30857,10 @@
           ],
           [
             "2026-12-29",
+            25
+          ],
+          [
+            "2026-12-30",
             25
           ]
         ]
@@ -30604,6 +31088,10 @@
           [
             "2026-12-29",
             30
+          ],
+          [
+            "2026-12-30",
+            30
           ]
         ]
       }
@@ -30830,6 +31318,10 @@
           [
             "2026-12-29",
             43
+          ],
+          [
+            "2026-12-30",
+            44
           ]
         ],
         "casual-grossing": [
@@ -31052,6 +31544,10 @@
           [
             "2026-12-29",
             35
+          ],
+          [
+            "2026-12-30",
+            36
           ]
         ]
       }
@@ -31277,6 +31773,10 @@
           ],
           [
             "2026-12-29",
+            38
+          ],
+          [
+            "2026-12-30",
             38
           ]
         ]
@@ -31504,6 +32004,10 @@
           [
             "2026-12-29",
             11
+          ],
+          [
+            "2026-12-30",
+            11
           ]
         ],
         "casual-grossing": [
@@ -31726,6 +32230,10 @@
           [
             "2026-12-29",
             34
+          ],
+          [
+            "2026-12-30",
+            36
           ]
         ]
       }
@@ -31952,10 +32460,14 @@
           [
             "2026-12-29",
             12
+          ],
+          [
+            "2026-12-30",
+            13
           ]
         ]
       }
     }
   },
-  "updatedAt": "2026-12-29T12:31:28+08:00"
+  "updatedAt": "2026-12-30T11:12:03+08:00"
 }
