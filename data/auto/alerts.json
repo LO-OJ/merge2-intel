@@ -1,6 +1,22 @@
 {
   "alerts": [
     {
+      "id": "alert-20270102-us-puzzle-grossing-merge-mansion-rank-jump",
+      "date": "2027-01-02",
+      "type": "rank-jump",
+      "country": "us",
+      "kindId": "puzzle-grossing",
+      "appId": "1484442152",
+      "name": "Merge Mansion: Mystery Story",
+      "rank": 13,
+      "prevRank": 35,
+      "confidence": "medium",
+      "summary": "Merge Mansion 在美区 Puzzle 畅销上升 22 名，第 35 → 第 13。",
+      "sourceUrl": "https://apps.apple.com/us/app/id1484442152",
+      "gameId": "merge-mansion",
+      "publisher": "Metacore Games Oy"
+    },
+    {
       "id": "alert-20261230-us-app-seaside-escape-2.12.5-version",
       "date": "2026-12-30",
       "type": "version",
@@ -791,5 +807,5 @@
       "sourceUrl": "https://apps.apple.com/us/app/id6618142292"
     }
   ],
-  "updatedAt": "2027-01-01T11:28:00+08:00"
+  "updatedAt": "2027-01-02T11:01:47+08:00"
 }
